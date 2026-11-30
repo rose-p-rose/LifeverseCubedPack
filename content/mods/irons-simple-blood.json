@@ -1,0 +1,23 @@
+{
+  "name": "Iron's Simple Blood",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "l7Ddlxg5",
+      "slug": "irons-simple-blood",
+      "versionId": "ay2cFXz0",
+      "versionNumber": "1.21.1-1.0.5",
+      "filename": "simpleblood-1.21.1-1.0.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/l7Ddlxg5/versions/ay2cFXz0/simpleblood-1.21.1-1.0.5.jar",
+      "sha1": "78a56b59a32fb1f61fa02bd83661034687697372",
+      "sha512": "e171b7e446b5c926626018255eb7a1e4ba0ed0dbfae78bef7179bb847171479119070893bac69d2fb53cbe7b4593fd011606725ff1535b835589118b2c7ca152",
+      "fileSize": 71624
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,6 +1,6 @@
 # LifeVerse Cubed
 
-**Minecraft 1.21.1 · NeoForge 21.1.267**, 234 mods (6 dependencies), 20 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.267**, 235 mods (6 dependencies), 20 resource packs
 
 ## Contents
 
@@ -26,6 +26,7 @@
 - [Artemis' Laboratory Blocks](https://modrinth.com/project/artemis-laboratory-blocks) `1.0-neoforge-mc1.21.1`
 - [Backpacked](https://www.curseforge.com/projects/352835) `Backpacked 3.0.5`
 - [Backpacked: World of Color](https://modrinth.com/project/backpacked-world-of-color) `3.0.3`
+- [Bear's Storage Crates](https://modrinth.com/project/bears-storage-crates) `1.0.4`
 - [Better Third Person](https://modrinth.com/project/better-third-person) `1.9.0`
 - [Better Tridents](https://modrinth.com/project/better-tridents) `v21.1.0-1.21.1-NeoForge`
 - [Better Trim Tooltips Reborn](https://modrinth.com/project/better-trim-tooltips-reborn) `1.1.0+neoforge`
@@ -56,7 +57,6 @@
 - [Create Aeronautics: Encased Fluid Pipes](https://modrinth.com/project/create-aeronautics-encased-fluid-pipes) `1.0.8`
 - [Create Aeronautics: Vapor Trails](https://modrinth.com/project/create-aeronautics-vapor-trails) `2.4.0`
 - [Create Cobblestone](https://modrinth.com/project/create-cobblestone) `1.5.1+neoforge-1.21.1-160`
-- [Create Smart Bounds](https://modrinth.com/project/create-smart-bounds) `1.1.0`
 - [Create Utilities (Unofficial Port)](https://modrinth.com/project/create-utilities-unofficial-port) `0.3.7`
 - [Create: Aeroworks](https://modrinth.com/project/create-aeroworks) `1.5.0+mc1.21.1`
 - [Create: Alerted](https://modrinth.com/project/create-alerted) `0.2.2`
@@ -65,7 +65,7 @@
 - [Create: Blocks & Bogies](https://modrinth.com/project/blocks-bogies) `1.0.8-1.21.1`
 - [Create: Estrogen](https://modrinth.com/project/create-estrogen) `2.0.0+1.21.1-neoforge`
 - [Create: Horse DECIMATION](https://modrinth.com/project/create-horse-decimation) `1.1.2`
-- [Create: Hostile Skies](https://modrinth.com/project/create-hostile-skies) `0.2.6`
+- [Create: Hostile Skies](https://modrinth.com/project/create-hostile-skies) `0.3.0`
 - [Create: Retrimmed](https://modrinth.com/project/create-retrimmed) `V2`
 - [Create: Security Program](https://modrinth.com/project/create-security-program) `1.21.1-2.01-release`
 - [Create: Some Assembly Required](https://modrinth.com/project/some-assembly-required) `5.2.8`
@@ -85,7 +85,7 @@
 - [Easy Mob Spawn Control](https://modrinth.com/project/easy-mob-spawn-control) `1.7.8`
 - [Easy Shulker Boxes](https://modrinth.com/project/easy-shulker-boxes) `v21.1.3-1.21.1-NeoForge`
 - [EMI](https://modrinth.com/project/emi) `1.1.24+1.21.1+neoforge`
-- [EMI: Create Schematics](https://modrinth.com/project/emi-create-schematics) `1.1.1`
+- [EMI: Create Schematics](https://modrinth.com/project/emi-create-schematics) `1.1.0`
 - [Entity Culling](https://modrinth.com/project/entityculling) `1.12.2`
 - [Estrogen](https://modrinth.com/project/estrogen) `6.0.10+1.21.1-neoforge`
 - [Etch and Copy](https://modrinth.com/project/etch-and-copy) `1.0`
@@ -126,10 +126,11 @@
 - [Hedge's Bestiary](https://modrinth.com/project/hedges-bestiary) `1.1.4`
 - [Hi-Fi](https://modrinth.com/project/hi-fi) `0.1.1`
 - [Horseman](https://modrinth.com/project/horseman) `1.5.13`
-- [illusion](https://modrinth.com/project/illusion) `1.1.2+mc1.21.1`
+- [illusion](https://modrinth.com/project/illusion) `1.1.3+mc1.21.1`
 - [Immersive Paintings](https://modrinth.com/project/immersive-paintings) `0.8.1+1.21.1`
 - [Iron's Arms 'n Artifice](https://modrinth.com/project/irons-artifice) `1.21.1-1.2.0`
 - [Iron's Lib](https://modrinth.com/project/irons-lib) `1.21.1-2.4.0`
+- [Iron's Simple Blood](https://modrinth.com/project/irons-simple-blood) `1.21.1-1.0.5`
 - [JamLib](https://modrinth.com/project/jamlib) `1.3.6+1.21.1`
 - [JEIOptimizer](https://modrinth.com/project/jeioptimizer) `1.2.1-19.64`
 - [Just Enough Effect Descriptions (JEED)](https://modrinth.com/project/just-enough-effect-descriptions-jeed) `1.21-2.3.6`

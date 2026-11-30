@@ -69,6 +69,10 @@
       "sha1": "86a6453d90c72abead37b6e4142ff2a5df7701f0"
     },
     {
+      "path": "content/mods/bears-storage-crates.json",
+      "sha1": "91aa4cc393b7153445366df83af4212b17872c12"
+    },
+    {
       "path": "content/mods/better-third-person.json",
       "sha1": "87c9253a608952392a72128319b2d264d01081c1"
     },
@@ -218,7 +222,7 @@
     },
     {
       "path": "content/mods/create-hostile-skies.json",
-      "sha1": "4790f26574211f18fc7e7f353f7fbf6a54dd6cd3"
+      "sha1": "23c228cef2cb411e08cca2592082ebaf2df7b80f"
     },
     {
       "path": "content/mods/create-rail-grinding.json",
@@ -231,10 +235,6 @@
     {
       "path": "content/mods/create-security-program.json",
       "sha1": "75eeec4b897313f61542efef913c8dba62485cb6"
-    },
-    {
-      "path": "content/mods/create-smart-bounds.json",
-      "sha1": "331e5eb4c859ee23d6c272e8bb5b52abc98f967e"
     },
     {
       "path": "content/mods/create-steam-n-rails-1-21-1.json",
@@ -254,7 +254,7 @@
     },
     {
       "path": "content/mods/create.json",
-      "sha1": "bc866a433bdb8752f8c15471bba0d637009d9d99"
+      "sha1": "dc89f9db9ac49f59f4ac82b322568355da1534a6"
     },
     {
       "path": "content/mods/creature-feature.json",
@@ -306,7 +306,7 @@
     },
     {
       "path": "content/mods/emi-create-schematics.json",
-      "sha1": "0d6d6dd1e7af54d9de626c399ed2ec24214b51d9"
+      "sha1": "1c928f1539b9adf3169e06dff22e5809540ad10f"
     },
     {
       "path": "content/mods/emi.json",
@@ -454,7 +454,7 @@
     },
     {
       "path": "content/mods/illusion.json",
-      "sha1": "f3b270f83223de189d89ca0d11f65208f593f04d"
+      "sha1": "c4d9bf3b80042ccaf09bfc3d6204f4b6f9e956a3"
     },
     {
       "path": "content/mods/immersive-overlays.json",
@@ -471,6 +471,10 @@
     {
       "path": "content/mods/irons-lib.json",
       "sha1": "c409997e5da4c3626e6d41a54ddde0fb0d6d0993"
+    },
+    {
+      "path": "content/mods/irons-simple-blood.json",
+      "sha1": "1b396a8c0728c43b1f01732336c0fa888ad6d94d"
     },
     {
       "path": "content/mods/item-descriptions.json",

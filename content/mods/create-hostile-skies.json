@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "78hqRjWm",
       "slug": "create-hostile-skies",
-      "versionId": "HaZ4GxKd",
-      "versionNumber": "0.2.6",
-      "filename": "hostile_skies-0.2.6.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/78hqRjWm/versions/HaZ4GxKd/hostile_skies-0.2.6.jar",
-      "sha1": "25eadcdcf4db40b5e5e33f3aa7080f71fe4033ee",
-      "sha512": "aacb60d2392aa2cf36417d60f95afd4ee334e5c4e3d0a426dfd3db1c5ff09ee012cc942995bd9f89c67b08ed19cf946c467431386e97dc893199804a817d9343",
-      "fileSize": 9708039
+      "versionId": "4ksgKq8K",
+      "versionNumber": "0.3.0",
+      "filename": "hostile_skies-0.3.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/78hqRjWm/versions/4ksgKq8K/hostile_skies-0.3.0.jar",
+      "sha1": "f2c7af75a34a3bf6b522e684a26e109e1374ba0f",
+      "sha512": "5bf3b5f3e42a03f4b67dbda49394b3629029fe611bbed9277afa995f1bca5dc22cf25ee0dd82c8ee313a614eb664a371ce5a7841c7e6abc6ea0d842f5077e400",
+      "fileSize": 9719238
     }
   },
   "dependents": [],
