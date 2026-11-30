@@ -1,0 +1,23 @@
+{
+  "name": "Create Smart Bounds",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "kSok4DxT",
+      "slug": "create-smart-bounds",
+      "versionId": "7hxjQATG",
+      "versionNumber": "1.1.0",
+      "filename": "smart_bounds-1.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/kSok4DxT/versions/7hxjQATG/smart_bounds-1.1.0.jar",
+      "sha1": "315a85b3996c9bff38ae974ff79164b3f60d0881",
+      "sha512": "1376bb34aa16ec703b9dbc0f8e819387696bc91703522a176b8bd0f2e40f9ac4aec4d0937ace5144db338075f3c7734428972aae4e26295195c269d05a2af485",
+      "fileSize": 132904
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

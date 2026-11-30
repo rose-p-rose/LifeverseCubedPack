@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "jcYHXHwz",
       "slug": "vb-compat",
-      "versionId": "cIu6DvNo",
-      "versionNumber": "2.3",
-      "filename": "vb-compat-2.3-1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/jcYHXHwz/versions/cIu6DvNo/vb-compat-2.3-1.21.1.jar",
-      "sha1": "a3a9b377ba4f8ae9cc2b46a74542258d7a328ac1",
-      "sha512": "59e9a7a0cac41855738eb166024539428a11c41ed9cf4d2256bb11d1fd609cb019bd099e95065f142f77421c2ed88f4820ec6810e454d57e46362878e24973e6",
-      "fileSize": 63564
+      "versionId": "ctCEguuC",
+      "versionNumber": "2.4",
+      "filename": "vb-compat-2.4-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/jcYHXHwz/versions/ctCEguuC/vb-compat-2.4-1.21.1.jar",
+      "sha1": "e4f65f924b623c7b3fddb89a81351acdb7686372",
+      "sha512": "dde1c04c9928bd487acff67af60232d71d68315d76e896c833c432940651ab37b24c792cf15104afa21b0aa7eaf102c62bc1177bfae8845d00bf6cfbdecc6e03",
+      "fileSize": 66141
     }
   },
   "dependents": [],

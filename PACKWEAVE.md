@@ -1,13 +1,13 @@
 # LifeVerse Cubed
 
-**Minecraft 1.21.1 · NeoForge 21.1.267**, 230 mods (6 dependencies), 20 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.267**, 234 mods (6 dependencies), 20 resource packs
 
 ## Contents
 
 - [(Bee's) Fancy Crops](https://modrinth.com/project/fancy-crops) `1.3`
 - [(Unofficial) Mandala's GUI - Dark Mode Mod Compatibility](https://modrinth.com/project/unofficial-mandalas-gui-dark-mode-mod-compatibility) `0.3`
-- [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) `3.3.12-neoforge-1.21`
-- [[ETF] Entity Texture Features](https://modrinth.com/project/entitytexturefeatures) `7.2.7-neoforge-1.21`
+- [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) `3.3.15-neoforge-1.21`
+- [[ETF] Entity Texture Features](https://modrinth.com/project/entitytexturefeatures) `7.2.8-neoforge-1.21`
 - [Abundant Atmosphere](https://modrinth.com/project/abundant-atmosphere) `1.21.1-2.0.0-beta2.1`
 - [Abundant Delight](https://modrinth.com/project/abundant-delight) `1.0.0`
 - [Aeronautics Propeller Blur](https://modrinth.com/project/aeronautics-propeller-blur) `1.0a`
@@ -15,7 +15,7 @@
 - [AeroWear](https://modrinth.com/project/aerowear) `1.0.0`
 - [All Tutta's Needs](https://modrinth.com/project/alltuttasneeds) `3.4.0`
 - [Amended SVC Icons](https://modrinth.com/project/amendedicons) `v2.0`
-- [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.1`
+- [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.2`
 - [Ancient Remnants: Monoliths](https://modrinth.com/project/ancient-remnants) `1.5.2`
 - [Animal  Weights](https://www.curseforge.com/projects/1544774) `animalweights-1.21.1-NeoForge-1.2.1.jar`
 - [anti's Keep Equipment](https://modrinth.com/project/antis-keep-equipment) `1.2`
@@ -45,7 +45,7 @@
 - [Clutter No More](https://modrinth.com/project/clutternomore) `3.1.3+1.21.1-neoforge`
 - [Collective](https://modrinth.com/project/collective) `1.21.1-8.88-fabric+forge+neo`
 - [Configured](https://www.curseforge.com/projects/457570) `Configured 2.6.3`
-- [Controlling](https://modrinth.com/project/controlling) `19.0.5`
+- [Controlling](https://modrinth.com/project/controlling) `19.0.7`
 - [Cool Gravestones](https://modrinth.com/project/cool-gravestones) `1.0`
 - [Cool Rain Reforged](https://modrinth.com/project/cool-rain-reforged) `1.0.2`
 - [Crafting Mats](https://modrinth.com/project/crafting-mats) `1.1.0+neoforge-1.21.1`
@@ -56,6 +56,7 @@
 - [Create Aeronautics: Encased Fluid Pipes](https://modrinth.com/project/create-aeronautics-encased-fluid-pipes) `1.0.8`
 - [Create Aeronautics: Vapor Trails](https://modrinth.com/project/create-aeronautics-vapor-trails) `2.4.0`
 - [Create Cobblestone](https://modrinth.com/project/create-cobblestone) `1.5.1+neoforge-1.21.1-160`
+- [Create Smart Bounds](https://modrinth.com/project/create-smart-bounds) `1.1.0`
 - [Create Utilities (Unofficial Port)](https://modrinth.com/project/create-utilities-unofficial-port) `0.3.7`
 - [Create: Aeroworks](https://modrinth.com/project/create-aeroworks) `1.5.0+mc1.21.1`
 - [Create: Alerted](https://modrinth.com/project/create-alerted) `0.2.2`
@@ -84,7 +85,8 @@
 - [Easy Mob Spawn Control](https://modrinth.com/project/easy-mob-spawn-control) `1.7.8`
 - [Easy Shulker Boxes](https://modrinth.com/project/easy-shulker-boxes) `v21.1.3-1.21.1-NeoForge`
 - [EMI](https://modrinth.com/project/emi) `1.1.24+1.21.1+neoforge`
-- [EMI: Create Schematics](https://modrinth.com/project/emi-create-schematics) `1.1.0`
+- [EMI: Create Schematics](https://modrinth.com/project/emi-create-schematics) `1.1.1`
+- [Entity Culling](https://modrinth.com/project/entityculling) `1.12.2`
 - [Estrogen](https://modrinth.com/project/estrogen) `6.0.10+1.21.1-neoforge`
 - [Etch and Copy](https://modrinth.com/project/etch-and-copy) `1.0`
 - [Etched](https://modrinth.com/project/etched) `5.1.0`
@@ -101,6 +103,7 @@
 - [Farcr's Better Dirt - Modded Compat](https://modrinth.com/project/farcrs-better-dirt-modded-compat) `1.04`
 - [Farcr's Re-Crafted](https://modrinth.com/project/farcrs-re-crafted) `2.28.1`
 - [Farmer's Delight](https://modrinth.com/project/farmers-delight) `1.21.1-1.3.4`
+- [ferrets_figura_functions-1.2.1](https://github.com/Jeceratops/Ferrets-Figura-Functions/releases/download/v1.2.1/ferrets_figura_functions-1.2.1.jar)
 - [Field Guide](https://modrinth.com/project/field-guide) `1.26.0+1.21.1-neoforge`
 - [Figura](https://modrinth.com/project/figura) `0.1.6+1.21.1`
 - [Flappy Wings](https://modrinth.com/project/flappy-wings) `1.0.1`
@@ -113,12 +116,12 @@
 - [Fusion (Connected Textures)](https://modrinth.com/project/fusion-connected-textures) `1.3.16-neoforge-mc1.21.1`
 - [Fzzy Config](https://modrinth.com/project/fzzy-config) `0.7.7+fix1+1.21+neoforge`
 - [Gallery](https://modrinth.com/project/gallery) `2.0.1`
-- [Geckolib](https://modrinth.com/project/geckolib) `4.9.4`
+- [Geckolib](https://modrinth.com/project/geckolib) `4.9.5`
 - [Glow](https://modrinth.com/project/glows) `1.3.2`
 - [Gravestone and Sable Compatibility Patch](https://modrinth.com/project/gravestone-and-sable-compatibility-patch) `1.0.0`
 - [GraveStone Mod](https://modrinth.com/project/gravestone-mod) `neoforge-1.21.1-1.0.40`
 - [Gravestone x Curios API Compat](https://modrinth.com/project/gravestone-x-curios-api-compat) `4.2.1`
-- [Hallmark](https://modrinth.com/project/hallmark) `1.0.1`
+- [Hallmark](https://modrinth.com/project/hallmark) `1.0.2`
 - [Haunted Harvest](https://modrinth.com/project/haunted-harvest) `1.21-3.5.2`
 - [Hedge's Bestiary](https://modrinth.com/project/hedges-bestiary) `1.1.4`
 - [Hi-Fi](https://modrinth.com/project/hi-fi) `0.1.1`
@@ -152,7 +155,7 @@
 - [Mino++](https://modrinth.com/project/minopp) `1.5.0+1.21.1-neoforge`
 - [Model Gap Fix](https://modrinth.com/project/modelfix) `1.21-1.10`
 - [Monsters in the Closet](https://modrinth.com/project/monsters-in-the-closet) `1.0.3+1.21-neo`
-- [Moonlight Lib](https://modrinth.com/project/moonlight) `1.21.1-3.8.5`
+- [Moonlight Lib](https://modrinth.com/project/moonlight) `1.21.1-3.9.0`
 - [MrCrayfish's Furniture Mod: Refurbished](https://www.curseforge.com/projects/897116) `
 MrCrayfish's Furniture Mod: Refurbished 1.0.22`
 - [MRU](https://modrinth.com/project/mru) `1.0.41+1.21.1-neoforge`
@@ -191,9 +194,9 @@ MrCrayfish's Furniture Mod: Refurbished 1.0.22`
 - [Resourceful Config](https://modrinth.com/project/resourceful-config) `3.0.11`
 - [Respawning Animals](https://modrinth.com/project/respawning-animals) `v21.1.2-1.21.1-NeoForge`
 - [RightClickHarvest](https://modrinth.com/project/rightclickharvest) `4.7.2+1.21.1`
-- [RPG Dialogue](https://modrinth.com/project/rpg-dialogue) `1.1.3`
-- [RPG Errands](https://modrinth.com/project/rpg-errands) `1.0.2`
-- [RPG Villagers](https://www.curseforge.com/projects/1636324) `RPG Villagers 1.3.1 (NeoForge)`
+- [RPG Dialogue](https://modrinth.com/project/rpg-dialogue) `1.1.4`
+- [RPG Errands](https://modrinth.com/project/rpg-errands) `1.0.3`
+- [RPG Villagers](https://www.curseforge.com/projects/1636324) `RPG Villagers 1.3.2 (NeoForge)`
 - [Sable](https://modrinth.com/project/sable) `2.0.6+mc1.21.1`
 - [Sable CleanUp](https://modrinth.com/project/sable-cleanup) `0.4.0`
 - [Sable Touys](https://modrinth.com/project/touys) `neoforge-1.1.0`
@@ -214,6 +217,7 @@ MrCrayfish's Furniture Mod: Refurbished 1.0.22`
 - [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.13-neoforge`
 - [Sodium Dynamic Lights](https://modrinth.com/project/sodium-dynamic-lights) `neoforge-1.21.1-1.0.10`
 - [Sons of Sins](https://modrinth.com/project/sons-of-sins) `2.2.1.d`
+- [Sound Physics Remastered](https://modrinth.com/project/sound-physics-remastered) `neoforge-1.21.1-1.5.2`
 - [Sounds](https://modrinth.com/project/sound) `2.4.22+lts+1.21.1-neoforge`
 - [spark](https://modrinth.com/project/spark) `1.10.124-neoforge-1.21.1`
 - [Spawn Spires](https://modrinth.com/project/spawn-spires) `1.0.6`
@@ -235,11 +239,11 @@ MrCrayfish's Furniture Mod: Refurbished 1.0.22`
 - [Surveyor Map Framework](https://modrinth.com/project/surveyor) `1.2.4+1.21`
 - [Sweety's Archaeology](https://modrinth.com/project/sweety-archaeology) `1.1.1`
 - [Synesthesia: Sound Visualizer](https://modrinth.com/project/synesthesia) `1.0.0`
-- [Tiny Flowers](https://modrinth.com/project/tiny-flowers) `v2.1.0+1.21.1-neoforge`
+- [Tiny Flowers](https://modrinth.com/project/tiny-flowers) `v2.1.1+1.21.1-neoforge`
 - [Tolerable Creepers](https://modrinth.com/project/tolerable-creepers) `2.3.0-1.21.1-neoforge`
 - [Unlocked Void Sea  - Aeronautics Addon](https://modrinth.com/project/unlocked-void-sea) `1.1.0`
 - [Vanilla Backport](https://modrinth.com/project/vanillabackport) `1.2.2`
-- [Vanilla Backport Compat](https://modrinth.com/project/vb-compat) `2.3`
+- [Vanilla Backport Compat](https://modrinth.com/project/vb-compat) `2.4`
 - [Vanity: Aesthetic Armory](https://modrinth.com/project/vanity-aesthetic-armory) `1.1.1`
 - [Vanity: Ancient Tool Variants](https://modrinth.com/project/vanity-ancient-tool-variants) `3.0.0`
 - [Vanity: Colossal Weapons](https://modrinth.com/project/vanity-colossal-weapons) `1.0.2`

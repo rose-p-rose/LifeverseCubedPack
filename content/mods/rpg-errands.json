@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "dyCvpPHH",
       "slug": "rpg-errands",
-      "versionId": "bYTTYDDO",
-      "versionNumber": "1.0.2",
-      "filename": "rpg_errands-neoforge-1.21.1-1.0.2.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/dyCvpPHH/versions/bYTTYDDO/rpg_errands-neoforge-1.21.1-1.0.2.jar",
-      "sha1": "af5254da245f19fbe63e7ad3a648836825158f32",
-      "sha512": "0812d84a5238c3633e528b4400aa64956ddcd1d44f460aff2f82ad1e3fc1cd4a1155ebedad057361c934c08c1d3ca460586b2acfd3759ae74f2742847021978a",
-      "fileSize": 113377
+      "versionId": "LUv7w9dV",
+      "versionNumber": "1.0.3",
+      "filename": "rpg_errands-neoforge-1.21.1-1.0.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/dyCvpPHH/versions/LUv7w9dV/rpg_errands-neoforge-1.21.1-1.0.3.jar",
+      "sha1": "8bfbdeea7f3fc53df37db0819f3b8435c61cc583",
+      "sha512": "0737804dd262dc8e7f5e006e3e0b433c12fab62fd1e8b45abaa1b2b58ed548541a16ffef037e63cc3fbf19d99d778ee688e41f2ea37fb1b6c0936837819f33b9",
+      "fileSize": 113589
     }
   },
   "dependents": [],
