@@ -830,7 +830,7 @@
     },
     {
       "path": "content/mods/starcatcher.json",
-      "sha1": "790e604e8591b587adca3b2a0628b1e7247843cf"
+      "sha1": "6d1bf336091c1b25fd9ecae613c65609c78bab4d"
     },
     {
       "path": "content/mods/starcatchers-delight.json",
@@ -2162,7 +2162,7 @@
     },
     {
       "path": "overrides/config/particular-common.toml",
-      "sha1": "6f525ebe8e8719fd08bc069dc25183fd0a8376dc"
+      "sha1": "04b38ee8aa98327e36a4be273e4a979162f599a7"
     },
     {
       "path": "overrides/config/patchouli-client.toml",

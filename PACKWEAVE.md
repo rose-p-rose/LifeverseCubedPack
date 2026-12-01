@@ -226,7 +226,7 @@ MrCrayfish's Furniture Mod: Refurbished 1.0.22`
 - [spark](https://modrinth.com/project/spark) `1.10.124-neoforge-1.21.1`
 - [Spawn Spires](https://modrinth.com/project/spawn-spires) `1.0.6`
 - [Spyglass Improvements](https://modrinth.com/project/spyglass-improvements) `1.5.7+mc1.21+neoforge`
-- [Starcatcher](https://modrinth.com/project/starcatcher) `4.1-NEOFORGE-1.21.1`
+- [Starcatcher](https://modrinth.com/project/starcatcher) `3.3.10-NEOFORGE-1.21.1`
 - [Starcatcher's Delight - Let's Do: Kaleidoscope edition](https://modrinth.com/project/starcatchers-delight) `3.2-NEOFORGE-1.21.1`
 - [Status Effect Bars Reforged](https://modrinth.com/project/status-effect-bars-reforged) `1.0.2`
 - [Steam 'n' Rails Neoforge](https://modrinth.com/project/create-steam-n-rails-1.21.1) `0.3.0-beta.2+neoforge-mc1.21.1`
