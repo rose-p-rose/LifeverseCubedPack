@@ -270,7 +270,7 @@
     },
     {
       "path": "content/mods/cuffed-ported.json",
-      "sha1": "8e8ab7bf376d89431e84423418437222b3208aba"
+      "sha1": "3bad3379c3ee6cf133f2a0d0b691bf76aaf5cc49"
     },
     {
       "path": "content/mods/curios.json",
@@ -337,6 +337,10 @@
       "sha1": "585690b53f660829294695ce6a5e5409b3993de9"
     },
     {
+      "path": "content/mods/eternal-christmas.json",
+      "sha1": "ad0ef64e637076bb313dad24d0051dee7b3e40fe"
+    },
+    {
       "path": "content/mods/every-compat.json",
       "sha1": "d1b001f784d92c4c20847cec4c8e578f78ebd6de"
     },
@@ -390,7 +394,7 @@
     },
     {
       "path": "content/mods/fragmentum.json",
-      "sha1": "5340876ab98cfb6909768c03503f58c89fefbc1f"
+      "sha1": "437b228d9c5145c4ac728c81eaf7521a8245a9ce"
     },
     {
       "path": "content/mods/framework.json",
@@ -410,7 +414,7 @@
     },
     {
       "path": "content/mods/geckolib.json",
-      "sha1": "02fb73471d9065d3db7cab4a6d011b67e8c04f53"
+      "sha1": "c38ea042914ab7e5c2fcebc053298a4dbbf67ef2"
     },
     {
       "path": "content/mods/gems-realm.json",
@@ -534,7 +538,7 @@
     },
     {
       "path": "content/mods/loot-journal.json",
-      "sha1": "bc20d00a084eac1a7a08e5f7638df9ce2dcecb18"
+      "sha1": "c89a8495a41938a2ca3b7eeac2effb6167c10362"
     },
     {
       "path": "content/mods/mannequins.json",
@@ -607,6 +611,14 @@
     {
       "path": "content/mods/notenoughrecipebook.json",
       "sha1": "98338f08ed850c99fbc72a91cb5b87f915e4b3b1"
+    },
+    {
+      "path": "content/mods/noweatherskip.json",
+      "sha1": "c90f1a9b5e7e3c8d595394f5581bb57be5cf7ad8"
+    },
+    {
+      "path": "content/mods/nw-snow-shovel-mod.json",
+      "sha1": "fd20037a53fb4a8479b0279375fb4e9ce9587ac4"
     },
     {
       "path": "content/mods/obscure-tooltips.json",
@@ -818,7 +830,7 @@
     },
     {
       "path": "content/mods/starcatcher.json",
-      "sha1": "6d1bf336091c1b25fd9ecae613c65609c78bab4d"
+      "sha1": "790e604e8591b587adca3b2a0628b1e7247843cf"
     },
     {
       "path": "content/mods/starcatchers-delight.json",

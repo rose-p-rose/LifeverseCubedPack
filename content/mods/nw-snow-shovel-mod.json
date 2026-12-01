@@ -1,0 +1,23 @@
+{
+  "name": "NWorks's Snow Shovel Mod",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "PPozuYoN",
+      "slug": "nw-snow-shovel-mod",
+      "versionId": "oP9TPFxR",
+      "versionNumber": "1.0.0",
+      "filename": "snowshovel-1.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/PPozuYoN/versions/oP9TPFxR/snowshovel-1.0.0.jar",
+      "sha1": "d9c8fd7c5e220feb828d56fbbaf23fed97d5c7d9",
+      "sha512": "72cd2d05870c4d10181fc014168dec50289e348f26c00eaacaab7464177b6fed1aca20aefb264ecef804c11bb8761eb7ff101e62bfbba0bf2eac911ca773b3e1",
+      "fileSize": 49064
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

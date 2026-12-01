@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "OJ6ZYz5L",
       "slug": "loot-journal",
-      "versionId": "zyIMDDzM",
-      "versionNumber": "6.2.2",
-      "filename": "loot_journal-neoforge-1.21.1-6.2.2.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/OJ6ZYz5L/versions/zyIMDDzM/loot_journal-neoforge-1.21.1-6.2.2.jar",
-      "sha1": "9f6030dd1f081bc71f24e5c50ff83d58ce8e4cc4",
-      "sha512": "da6be07bebe1f2f38242568a49e13020c4cbead8e563d02d5106110ce3bc34525c2388ce47d36b477db8dcc7661afc38fa9eb243cc42c53737c531e0b5189c77",
-      "fileSize": 304549
+      "versionId": "uA1XggqX",
+      "versionNumber": "7.0.0",
+      "filename": "loot_journal-7.0.0+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/OJ6ZYz5L/versions/uA1XggqX/loot_journal-7.0.0%2B1.21.1-neoforge.jar",
+      "sha1": "27896494f1dd805e35573992642b9ed1ce04d0f3",
+      "sha512": "de7b9e6512fed3307cc7eaaf37e4b3991acccd3e7fee5497691f96b4b8859d29a2fe3d45fde4d69c067de5a227f818aa567dd2aec8864e4659c78da7dc1730f0",
+      "fileSize": 578899
     }
   },
   "dependents": [],

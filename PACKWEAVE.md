@@ -1,6 +1,6 @@
 # LifeVerse Cubed
 
-**Minecraft 1.21.1 · NeoForge 21.1.267**, 235 mods (6 dependencies), 20 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.267**, 238 mods (6 dependencies), 20 resource packs
 
 ## Contents
 
@@ -75,7 +75,7 @@
 - [Creature Feature](https://modrinth.com/project/creature-feature) `1.3.0`
 - [Crops Love Rain](https://modrinth.com/project/crops-love-rain) `3.2.2+1.21.5-neoforge`
 - [Crunchy Crunchy Advancements](https://modrinth.com/project/crunchy-crunchy-advancements) `1.7.2+1.21`
-- [Cuffed Ported](https://modrinth.com/project/cuffed-ported) `1.0.2`
+- [Cuffed Ported](https://modrinth.com/project/cuffed-ported) `1.1.0`
 - [Curios API](https://modrinth.com/project/curios) `9.5.1+1.21.1`
 - [Cut Through](https://modrinth.com/project/cut-through) `v21.1.0-1.21.1-NeoForge`
 - [Cynosure](https://modrinth.com/project/cynosure) `1.0.3-neoforge`
@@ -90,6 +90,7 @@
 - [Estrogen](https://modrinth.com/project/estrogen) `6.0.10+1.21.1-neoforge`
 - [Etch and Copy](https://modrinth.com/project/etch-and-copy) `1.0`
 - [Etched](https://modrinth.com/project/etched) `5.1.0`
+- [Eternal Christmas](https://modrinth.com/project/eternal-christmas) `1.0.0-1.21.1`
 - [Every Compat (Gems Realm)](https://modrinth.com/project/gems-realm) `1.21-2.11.7`
 - [Every Compat (Stone Zone)](https://modrinth.com/project/stone-zone) `1.21-2.11.23`
 - [Every Compat (Wood Good)](https://modrinth.com/project/every-compat) `1.21-2.11.62`
@@ -110,13 +111,13 @@
 - [Flat Man's Pebbles](https://modrinth.com/project/flat-mans-pebbles) `0.0.1`
 - [Fontolith](https://modrinth.com/project/fontolith) `1.1.2`
 - [Forgified Fabric API](https://modrinth.com/project/forgified-fabric-api) `0.116.15+2.3.6+1.21.1`
-- [Fragmentum](https://modrinth.com/project/fragmentum) `5.4.0`
+- [Fragmentum](https://modrinth.com/project/fragmentum) `5.5.0`
 - [Framework](https://www.curseforge.com/projects/549225) `Framework 0.13.11`
 - [Furniture with create and sable compat](https://modrinth.com/project/lets-do-furniture-another-furniture-handcrafted-create-sable) `5.0`
 - [Fusion (Connected Textures)](https://modrinth.com/project/fusion-connected-textures) `1.3.16-neoforge-mc1.21.1`
 - [Fzzy Config](https://modrinth.com/project/fzzy-config) `0.7.7+fix1+1.21+neoforge`
 - [Gallery](https://modrinth.com/project/gallery) `2.0.1`
-- [Geckolib](https://modrinth.com/project/geckolib) `4.9.5`
+- [Geckolib](https://modrinth.com/project/geckolib) `4.9.6`
 - [Glow](https://modrinth.com/project/glows) `1.3.2`
 - [Gravestone and Sable Compatibility Patch](https://modrinth.com/project/gravestone-and-sable-compatibility-patch) `1.0.0`
 - [GraveStone Mod](https://modrinth.com/project/gravestone-mod) `neoforge-1.21.1-1.0.40`
@@ -141,7 +142,7 @@
 - [Lithium](https://modrinth.com/project/lithium) `mc1.21.1-0.15.4-neoforge`
 - [Living Wind](https://www.curseforge.com/projects/1743716) `v1.4.1 - [NeoForge 1.21.1]`
 - [Lodestone](https://modrinth.com/project/lodestonelib) `1.8.2`
-- [Loot Journal: Pickup Notifier](https://modrinth.com/project/loot-journal) `6.2.2`
+- [Loot Journal: Pickup Notifier](https://modrinth.com/project/loot-journal) `7.0.0`
 - [Mandala's GUI - Compats & Fixes](https://modrinth.com/project/mandalas-gui-compats-fixes) `1.2.2`
 - [Mandala's GUI - Dark mode](https://modrinth.com/project/mandalas-gui-dark-mode) `2.1`
 - [Mandala's GUI - Dark mode Curios API Compat](https://modrinth.com/project/mandalas-gui-dark-mode-curios-api-compat) `1.1.0`
@@ -170,6 +171,8 @@ MrCrayfish's Furniture Mod: Refurbished 1.0.22`
 - [No Precision Mechanism Junk](https://modrinth.com/project/no-precision-mechanism-junk) `1.1.0-neo+mod`
 - [No Tab](https://modrinth.com/project/no-tab) `0.0.1`
 - [Not Enough Recipe Book [NERB]](https://modrinth.com/project/notenoughrecipebook) `0.6.2+1.21.1`
+- [NoWeatherSkip](https://modrinth.com/project/noweatherskip) `1.1.1-neoforge+mc1.20.6`
+- [NWorks's Snow Shovel Mod](https://modrinth.com/project/nw-snow-shovel-mod) `1.0.0`
 - [Obscure Tooltips](https://modrinth.com/project/obscure-tooltips) `4.2.5`
 - [Offgrid](https://modrinth.com/project/offgrid) `1.0.7+1.21.1-neoforge`
 - [One Click Join](https://modrinth.com/project/one-click-join) `1.3.1`
@@ -223,7 +226,7 @@ MrCrayfish's Furniture Mod: Refurbished 1.0.22`
 - [spark](https://modrinth.com/project/spark) `1.10.124-neoforge-1.21.1`
 - [Spawn Spires](https://modrinth.com/project/spawn-spires) `1.0.6`
 - [Spyglass Improvements](https://modrinth.com/project/spyglass-improvements) `1.5.7+mc1.21+neoforge`
-- [Starcatcher](https://modrinth.com/project/starcatcher) `3.3.10-NEOFORGE-1.21.1`
+- [Starcatcher](https://modrinth.com/project/starcatcher) `4.1-NEOFORGE-1.21.1`
 - [Starcatcher's Delight - Let's Do: Kaleidoscope edition](https://modrinth.com/project/starcatchers-delight) `3.2-NEOFORGE-1.21.1`
 - [Status Effect Bars Reforged](https://modrinth.com/project/status-effect-bars-reforged) `1.0.2`
 - [Steam 'n' Rails Neoforge](https://modrinth.com/project/create-steam-n-rails-1.21.1) `0.3.0-beta.2+neoforge-mc1.21.1`

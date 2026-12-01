@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "h2jXvxNR",
       "slug": "starcatcher",
-      "versionId": "D3OA7xyh",
-      "versionNumber": "3.3.10-NEOFORGE-1.21.1",
-      "filename": "starcatcher-3.3.10-NEOFORGE-1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/h2jXvxNR/versions/D3OA7xyh/starcatcher-3.3.10-NEOFORGE-1.21.1.jar",
-      "sha1": "e3e5749556bd96d9972583d741b986f801249a3f",
-      "sha512": "d6b067cd224524aaaea447e2d1b22b0559a83b4abea67a331717b63de6399dfda800521f43344b98bd4199485b382e8fca97e716ade0cb32bb3b06262156e109",
-      "fileSize": 4814033
+      "versionId": "vYaQvwau",
+      "versionNumber": "4.1-NEOFORGE-1.21.1",
+      "filename": "starcatcher-4.1-NEOFORGE-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/h2jXvxNR/versions/vYaQvwau/starcatcher-4.1-NEOFORGE-1.21.1.jar",
+      "sha1": "134bd930ba01847488dac43e28d3a41cc42ac4ed",
+      "sha512": "d9762c54353a12c73834839fddfa370a3a3c2085e54a9ada7319240d202a46dcedd8171bddb32c5ffb62b2b7040231f0dbe81862429084b95add8c3c1a335758",
+      "fileSize": 5147171
     }
   },
   "dependents": [

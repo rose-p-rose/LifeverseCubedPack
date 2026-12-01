@@ -1,0 +1,23 @@
+{
+  "name": "NoWeatherSkip",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ncsAPvAb",
+      "slug": "noweatherskip",
+      "versionId": "GtslMbzV",
+      "versionNumber": "1.1.1-neoforge+mc1.20.6",
+      "filename": "noweatherskip_mt-1.1.1-neoforge+mc1.20.6.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ncsAPvAb/versions/GtslMbzV/noweatherskip_mt-1.1.1-neoforge%2Bmc1.20.6.jar",
+      "sha1": "f513108728c1a7558a8291c97aeef203bce940ee",
+      "sha512": "079de49d15aa60de8c59345069f59a23417174332712dc7127980c2181a1f971b83cd9356f85004ccb7f57398178afb35e4bdfc7f119027bbf5e2d4da48ec2c0",
+      "fileSize": 5374
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}
