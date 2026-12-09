@@ -22,6 +22,9 @@
     "WEWiqYkW",
     "rZsQks7N"
   ],
+  "optionalDependents": [
+    "zuARv1N7"
+  ],
   "clientSide": "required",
   "serverSide": "required"
 }

@@ -1,0 +1,23 @@
+{
+  "name": "vista",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "zuARv1N7",
+      "slug": "vista_tv",
+      "versionId": "vM0oFhyB",
+      "versionNumber": "1.21.1-6.0.3",
+      "filename": "vista-1.21.1-6.0.3-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/zuARv1N7/versions/vM0oFhyB/vista-1.21.1-6.0.3-neoforge.jar",
+      "sha1": "9578f8d7f96d284c43a944bac3c75b29a576a033",
+      "sha512": "8bb6e88e06f0f0444b94a424b09d1a99506007799da26aa0846c09580bfd47f0118903576de3d54d1eecc4a7abd83dda5948d1f0972ba0ba48c885bf61d8b45b",
+      "fileSize": 5939791
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

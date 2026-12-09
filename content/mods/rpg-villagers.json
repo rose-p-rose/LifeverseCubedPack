@@ -8,12 +8,12 @@
     "curseforge": {
       "id": "1636324",
       "slug": "rpg-villagers",
-      "versionId": "9880552",
-      "versionNumber": "RPG Villagers 1.3.2 (NeoForge)",
-      "filename": "rpg_villagers-neoforge-1.21.1-1.3.2.jar",
-      "downloadUrl": "https://edge.forgecdn.net/files/9880/552/rpg_villagers-neoforge-1.21.1-1.3.2.jar",
-      "sha1": "324e58992fc93403913ecab978aa303688ec038a",
-      "fileSize": 385404
+      "versionId": "10047810",
+      "versionNumber": "RPG Villagers 1.3.3 (NeoForge)",
+      "filename": "rpg_villagers-neoforge-1.21.1-1.3.3.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/10047/810/rpg_villagers-neoforge-1.21.1-1.3.3.jar",
+      "sha1": "c5e61cce0944553401281dd92d53e136a2ab10af",
+      "fileSize": 385425
     }
   },
   "dependents": [],

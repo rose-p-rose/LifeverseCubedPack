@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "72RRCWM6",
       "slug": "field-guide",
-      "versionId": "U4FczxFF",
-      "versionNumber": "1.26.0+1.21.1-neoforge",
-      "filename": "fieldguide-1.26.0+1.21.1-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/72RRCWM6/versions/U4FczxFF/fieldguide-1.26.0%2B1.21.1-neoforge.jar",
-      "sha1": "13eca5c77a6d5b5843f90e1ae8f420a38ec86919",
-      "sha512": "9e15902b58675ce8dc6b8faa52c8fd649ce705f14b324c523da67688f19be62386beb5efc08be2fe45fe95e3e8fa676d44c7b7e09c5dd83a47d6d12034b89326",
-      "fileSize": 1333361
+      "versionId": "QLTl0B0f",
+      "versionNumber": "1.27.2+1.21.1-neoforge",
+      "filename": "fieldguide-1.27.2+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/72RRCWM6/versions/QLTl0B0f/fieldguide-1.27.2%2B1.21.1-neoforge.jar",
+      "sha1": "8d768ee77d2954d3231de040f66df63f08e69b70",
+      "sha512": "589da940d6cd6ddfab875d9c2407cd9932a2d0a80207208cb76b33dd9a4d8cc4b8c0cc0c8d4e1504855195ea39910703e69ed98a6f03ea35748ada5475de17a9",
+      "fileSize": 1343943
     }
   },
   "dependents": [],

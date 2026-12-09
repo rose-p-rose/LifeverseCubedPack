@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "gmVdcG6g",
       "slug": "one-click-join",
-      "versionId": "BJhKhfnD",
-      "versionNumber": "1.3.1",
-      "filename": "one-click-join-1.21.1-neoforge-1.3.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/gmVdcG6g/versions/BJhKhfnD/one-click-join-1.21.1-neoforge-1.3.1.jar",
-      "sha1": "1449650fb8f8add248eb5d48abac397f2800157d",
-      "sha512": "b5f3324ff581f89e6c6a2f4a6ca331db260d8293d43f855e25c137f564208299f142b9a3f60146a0f2eb891f9db6ba76aee0b6696a69b0be00c637150ddda79b",
-      "fileSize": 42457
+      "versionId": "odRF1YTB",
+      "versionNumber": "1.4.0",
+      "filename": "one-click-join-1.21.1-neoforge-1.4.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/gmVdcG6g/versions/odRF1YTB/one-click-join-1.21.1-neoforge-1.4.0.jar",
+      "sha1": "6eafaf29cf88d117350bef26161dfd3ab74f8a56",
+      "sha512": "195a3bd959c05f96cb24a1b9e5bead6aeb16a9a405086737cf4c73b75220bdc33245c8b62e27e44a7c734ede04d40a447bc53f6bfaaaac75815ece77fb090382",
+      "fileSize": 42453
     }
   },
   "dependents": [],

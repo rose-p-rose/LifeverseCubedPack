@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "NQ1C5Ka9",
       "slug": "cuffed-ported",
-      "versionId": "A4h3V9Ws",
-      "versionNumber": "1.1.0",
-      "filename": "Cuffed-1.21.1-1.1.0-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/NQ1C5Ka9/versions/A4h3V9Ws/Cuffed-1.21.1-1.1.0-neoforge.jar",
-      "sha1": "f614e7b4849bfb296e23f5cf8a1e9094bfd59bba",
-      "sha512": "77245093d5cd75dcef16b5b2b7c3cf6980337d23fa6f744917bcf63635807fad35fe654ac74fb6183d8bb12019d40aa482152e9e765823f36d4d375e68b6a483",
-      "fileSize": 1792753
+      "versionId": "W3mjcNN5",
+      "versionNumber": "1.1.1",
+      "filename": "Cuffed-1.21.1-1.1.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/NQ1C5Ka9/versions/W3mjcNN5/Cuffed-1.21.1-1.1.1-neoforge.jar",
+      "sha1": "5985a68ce405b64e7c40a22155356a526299c433",
+      "sha512": "653b62f353e8a02909684c6a2566a5d75a084e4ba921bbe87ce9b516ed8241b6fa9fdb90cd269258dc9c0424817b176ab7e5f459c8f8abf50bfd0f5e334a32f0",
+      "fileSize": 1795245
     }
   },
   "dependents": [],

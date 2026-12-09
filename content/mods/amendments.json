@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "6iTJugQR",
       "slug": "amendments",
-      "versionId": "N34MGPWN",
-      "versionNumber": "1.21-2.3.2",
-      "filename": "amendments-1.21-2.3.2-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/6iTJugQR/versions/N34MGPWN/amendments-1.21-2.3.2-neoforge.jar",
-      "sha1": "d7d9561a4b8801cc3078a786192c484a1848728c",
-      "sha512": "eaea1f04082a418470bc8de73ab523cdce1b31785996d72406650f4df6a33789e5702361e141823c8f5c37b8c4104b49527df6c9f11aefe74b7fbee39329817e",
-      "fileSize": 1240956
+      "versionId": "X7o83aAg",
+      "versionNumber": "1.21-2.3.5",
+      "filename": "amendments-1.21-2.3.5-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/6iTJugQR/versions/X7o83aAg/amendments-1.21-2.3.5-neoforge.jar",
+      "sha1": "977395998184616a90789bbdf2e5b5ab8c2e0b51",
+      "sha512": "5184cc1b958223444f9aa9950c57a42ccbdb435d4bfb1bc1e98edfc882b56766f9463ebfbe68cbd98c643469ac376576b7b6532a03759719ee8f97979af8121b",
+      "fileSize": 1252682
     }
   },
   "dependents": [],

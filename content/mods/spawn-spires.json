@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "OaKjpsRL",
       "slug": "spawn-spires",
-      "versionId": "am6GlYLW",
-      "versionNumber": "1.0.6",
-      "filename": "mobtowers-1.0.6.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/OaKjpsRL/versions/am6GlYLW/mobtowers-1.0.6.jar",
-      "sha1": "c17ce5455833fb96414f3a68bcd4791ea2871c06",
-      "sha512": "6a06de31f5c41797ca51882750db96077f6a5c47b9d31b44a6b1aca3be566d11a77dae73739c9109833124a0ecbb7b04372dad6368bfea151f94bfdddc3eaaf4",
-      "fileSize": 2061098
+      "versionId": "ww12TggC",
+      "versionNumber": "1.0.7",
+      "filename": "mobtowers-1.0.7.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/OaKjpsRL/versions/ww12TggC/mobtowers-1.0.7.jar",
+      "sha1": "e19992eb8a5a0da6e473f16ad413b139ea425fc1",
+      "sha512": "8d037276227daa9070430077e21a02195b29e7cb0a4211b3802a9853863dd0afb8f268dfb17018b086c84d68cb2eb78a107000e4ac60922d8d96dd0be03b228c",
+      "fileSize": 2067232
     }
   },
   "dependents": [],

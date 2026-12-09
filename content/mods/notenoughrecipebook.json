@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "bQh7xzFq",
       "slug": "notenoughrecipebook",
-      "versionId": "JxnUIrYz",
-      "versionNumber": "0.6.2+1.21.1",
-      "filename": "nerb-neoforge-0.6.2+1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/bQh7xzFq/versions/JxnUIrYz/nerb-neoforge-0.6.2%2B1.21.1.jar",
-      "sha1": "6996908a02219a3d189606eae369060f39d3deda",
-      "sha512": "5a743ecb42bce83e473f85b8765c832e79fb77999f167b651f649cdff8b7849c39647b95cdfcd829ac320c6cf41cfa6fcfc73bbf1a4818280c281b880f5a6f8c",
-      "fileSize": 49982
+      "versionId": "xYoXxIVs",
+      "versionNumber": "0.6.2.1+1.21.1",
+      "filename": "nerb-neoforge-0.6.2.1+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/bQh7xzFq/versions/xYoXxIVs/nerb-neoforge-0.6.2.1%2B1.21.1.jar",
+      "sha1": "4cbe7bc85a2dc12820c6e88355dd3eed7dfeaea8",
+      "sha512": "d3cb9bd1190d57ca1b8d831903ab43ec76a4ea9ce12edc762de5a84ea28d326e11c3b9bc7bbc470554ec0ecc051b612c764c7368eeabd0bedcd746a37bd45c26",
+      "fileSize": 50018
     }
   },
   "dependents": [],
