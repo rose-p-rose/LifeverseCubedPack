@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "9eGKb6K1",
       "slug": "simple-voice-chat",
-      "versionId": "iR08ksVF",
-      "versionNumber": "neoforge-1.21.1-2.6.27",
-      "filename": "voicechat-neoforge-1.21.1-2.6.27.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/9eGKb6K1/versions/iR08ksVF/voicechat-neoforge-1.21.1-2.6.27.jar",
-      "sha1": "8aded3a22614a8e1641973623e7817dccea513fa",
-      "sha512": "35a9411d71de86071501f6b42088585a1be6e90b03cafe75d89b53e913a5af9d5cdfa40a098d95908af63237577e58f6263ce4f676deec58aca2de0758eba9dd",
-      "fileSize": 4936802
+      "versionId": "1xbK8gcD",
+      "versionNumber": "neoforge-1.21.1-2.6.28",
+      "filename": "voicechat-neoforge-1.21.1-2.6.28.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/9eGKb6K1/versions/1xbK8gcD/voicechat-neoforge-1.21.1-2.6.28.jar",
+      "sha1": "b2c7af178ff79546e4f4eb6aab2883189c4c99be",
+      "sha512": "65d9f51d263928a670d8dda07b0240d4463a57bb40acc9758921f7adbaa3b32c2963d9dd6fabbee13307a887bdba691f0b52761395f31d664fc5680fedc3ef2f",
+      "fileSize": 4936883
     }
   },
   "dependents": [],

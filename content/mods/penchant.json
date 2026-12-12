@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "BTORUTmf",
       "slug": "penchant",
-      "versionId": "wcsDwzvg",
-      "versionNumber": "0.3.7+connector+mc1.21.1",
-      "filename": "penchant-0.3.7+connector+mc1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/BTORUTmf/versions/wcsDwzvg/penchant-0.3.7%2Bconnector%2Bmc1.21.1.jar",
-      "sha1": "ba62ee19bd8412f38436a809bb20f064cb6cab24",
-      "sha512": "53fac968b5bd7cf16151bbb135adc3ea650252289bcd805329d0dbc33cbebdda89513cd096e0581f74a113e1dd83ad8fd14d9e5f97639fa0708d2ffbc4966686",
-      "fileSize": 577598
+      "versionId": "e6caOo2J",
+      "versionNumber": "0.3.13+connector+mc1.21.1",
+      "filename": "penchant-0.3.13+connector+mc1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/BTORUTmf/versions/e6caOo2J/penchant-0.3.13%2Bconnector%2Bmc1.21.1.jar",
+      "sha1": "f4a6d035e153d5b8f19ee82c7d3e3f9ffb34a220",
+      "sha512": "aa7795513a2d4e4077c4f1fc48a12eb0492c241124afab1f5413c7999bd3d5e1c3bd0f267f6b0daa2328527f7dacca855d372c10e79f8e7baae6ed6ab55836e2",
+      "fileSize": 587528
     }
   },
   "dependents": [],

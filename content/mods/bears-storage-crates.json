@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "zSZk5pLt",
       "slug": "bears-storage-crates",
-      "versionId": "oR7FHDkZ",
-      "versionNumber": "1.0.4",
-      "filename": "bearsstoragecrates-neoforge-1.0.4.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/zSZk5pLt/versions/oR7FHDkZ/bearsstoragecrates-neoforge-1.0.4.jar",
-      "sha1": "cc20d1ada129357a08aa68246257f23fa04e0835",
-      "sha512": "553e589b51eaee8475f96cbf50e2742df0d44aac7dbaddebe9ef225a4a1c46defa4d9adcf78ae187b22c14a461584a4d966e9b6307419a5d73d93661a94c9098",
-      "fileSize": 430404
+      "versionId": "izmZibSm",
+      "versionNumber": "1.0.5",
+      "filename": "bearsstoragecrates-neoforge-1.0.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/zSZk5pLt/versions/izmZibSm/bearsstoragecrates-neoforge-1.0.5.jar",
+      "sha1": "bfbc35f4a0724bdfca1f9fd087045143674f72e7",
+      "sha512": "e26b9b3a33b8aa9e240bbb1f3a217e1b4d546aa31346af3987d60525002ac99f88483ae244c1f4d4991b40c70b369bf05b803273f79cba8043df6e3ae94c42c4",
+      "fileSize": 428371
     }
   },
   "dependents": [],

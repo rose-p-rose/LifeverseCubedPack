@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "SJDzFJH7",
       "slug": "cirrus",
-      "versionId": "VHN0gvNp",
-      "versionNumber": "1.4.2",
-      "filename": "cirrus-neoforge-1.21.1-1.4.2.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/SJDzFJH7/versions/VHN0gvNp/cirrus-neoforge-1.21.1-1.4.2.jar",
-      "sha1": "508e123146c7d953739334def6e8200d2c10a2e8",
-      "sha512": "36915180cd74e94f2279959dc711d5ef61d89286539adac06c8b5fabf83bc0e468f3ef4a51bbdd8393366763fb9ad69faed5a217e656b4ce035bc07b087c72bd",
-      "fileSize": 6486468
+      "versionId": "l9RtrPVC",
+      "versionNumber": "1.4.3",
+      "filename": "cirrus-neoforge-1.21.1-1.4.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/SJDzFJH7/versions/l9RtrPVC/cirrus-neoforge-1.21.1-1.4.3.jar",
+      "sha1": "8e9f4b31b8380f47808dcce7817bc3e2aa0031e4",
+      "sha512": "cf5c683f0a1ad08ce5986d13a8d37520947f8224ce536626deebccdf734e22553bf40ba97e08989ffcbe179c55a5c336df97633bffa9d38e1d7275daffc42c2a",
+      "fileSize": 6506080
     }
   },
   "dependents": [],

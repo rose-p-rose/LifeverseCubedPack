@@ -26,7 +26,7 @@
 - [Artemis' Laboratory Blocks](https://modrinth.com/project/artemis-laboratory-blocks) `1.0-neoforge-mc1.21.1`
 - [Backpacked](https://www.curseforge.com/projects/352835) `Backpacked 3.0.5`
 - [Backpacked: World of Color](https://modrinth.com/project/backpacked-world-of-color) `3.0.3`
-- [Bear's Storage Crates](https://modrinth.com/project/bears-storage-crates) `1.0.4`
+- [Bear's Storage Crates](https://modrinth.com/project/bears-storage-crates) `1.0.5`
 - [Better Third Person](https://modrinth.com/project/better-third-person) `1.9.0`
 - [Better Tridents](https://modrinth.com/project/better-tridents) `v21.1.0-1.21.1-NeoForge`
 - [Better Trim Tooltips Reborn](https://modrinth.com/project/better-trim-tooltips-reborn) `1.1.0+neoforge`
@@ -40,7 +40,7 @@
 - [Caverns & Chasms](https://modrinth.com/project/caverns-and-chasms) `3.0.1`
 - [Chat Heads](https://modrinth.com/project/chat-heads) `0.15.7`
 - [ChatHeads Figura Support](https://modrinth.com/project/chatheads-figura-support) `1.0.3+1.21.1-NeoForge`
-- [Cirrus](https://modrinth.com/project/cirrus) `1.4.2`
+- [Cirrus](https://modrinth.com/project/cirrus) `1.4.3`
 - [Cloth Config API](https://modrinth.com/project/cloth-config) `15.0.140+neoforge`
 - [Clumps](https://modrinth.com/project/clumps) `19.0.0.1`
 - [Clutter No More](https://modrinth.com/project/clutternomore) `3.1.5+1.21.1-neoforge`
@@ -182,7 +182,7 @@ MrCrayfish's Furniture Mod: Refurbished 1.0.22`
 - [Packet Fixer](https://modrinth.com/project/packet-fixer) `3.3.1`
 - [PaintersInc](https://modrinth.com/project/paintersinc) `2.0.0`
 - [Particular ✨ Reforged](https://modrinth.com/project/particular-reforged) `1.6.2`
-- [Penchant](https://modrinth.com/project/penchant) `0.3.7+connector+mc1.21.1`
+- [Penchant](https://modrinth.com/project/penchant) `0.3.13+connector+mc1.21.1`
 - [Pillager Caravans](https://modrinth.com/project/pillager-caravans) `3.0.1`
 - [Platform](https://modrinth.com/project/platform) `1.4.2`
 - [Polymorph](https://modrinth.com/project/polymorph) `1.2.0+1.21.1`
@@ -212,7 +212,7 @@ MrCrayfish's Furniture Mod: Refurbished 1.0.22`
 - [Seedy Saplings](https://modrinth.com/project/seedy-saplings) `2.0`
 - [ShatterLib | OctoLib](https://modrinth.com/project/shatterbyte-lib) `0.6.3.3+1.21`
 - [Simple Datapacks](https://modrinth.com/project/simple-datapacks) `2.9.1-neoforge+1.21`
-- [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.27`
+- [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.28`
 - [Simulated Diagram Snapshots](https://modrinth.com/project/simulated-diagram-snapshots) `1.0.3`
 - [Sinytra Connector](https://modrinth.com/project/connector) `2.0.0-beta.17+1.21.1`
 - [Sneaky Link](https://modrinth.com/project/sneaky-link) `3.0.0`
@@ -223,7 +223,7 @@ MrCrayfish's Furniture Mod: Refurbished 1.0.22`
 - [Sound Physics Remastered](https://modrinth.com/project/sound-physics-remastered) `neoforge-1.21.1-1.5.2`
 - [Sounds](https://modrinth.com/project/sound) `2.4.22+lts+1.21.1-neoforge`
 - [spark](https://modrinth.com/project/spark) `1.10.124-neoforge-1.21.1`
-- [Spawn Spires](https://modrinth.com/project/spawn-spires) `1.0.7`
+- [Spawn Spires](https://modrinth.com/project/spawn-spires) `1.0.8`
 - [Spyglass Improvements](https://modrinth.com/project/spyglass-improvements) `1.5.7+mc1.21+neoforge`
 - [Starcatcher](https://modrinth.com/project/starcatcher) `3.3.10-NEOFORGE-1.21.1`
 - [Starcatcher's Delight - Let's Do: Kaleidoscope edition](https://modrinth.com/project/starcatchers-delight) `3.2-NEOFORGE-1.21.1`
@@ -256,7 +256,7 @@ MrCrayfish's Furniture Mod: Refurbished 1.0.22`
 - [Vanity: Statue Decoration](https://modrinth.com/project/vanity-statue-decoration) `1.0`
 - [Veil Bonk](https://modrinth.com/project/veil-bonk) `1.21.1-0.3.2`
 - [Via Romana: Infrastructure-Driven Fast Travel](https://modrinth.com/project/via-romana) `2.2.3+1.21.1-neoforge`
-- [vista](https://modrinth.com/project/vista_tv) `1.21.1-6.0.3`
+- [vista](https://modrinth.com/project/vista_tv) `1.21.1-6.0.4`
 - [Wakes Reforged](https://modrinth.com/project/wakes-reforged) `1.4.1`
 - [Wandering Trader May Leave](https://modrinth.com/project/wandering-trader-may-leave) `1.21.1-2.0-fabric+forge+neo`
 - [Wet Backapacks](https://modrinth.com/project/wet-backapacks) `1.0.3`

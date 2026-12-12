@@ -70,7 +70,7 @@
     },
     {
       "path": "content/mods/bears-storage-crates.json",
-      "sha1": "91aa4cc393b7153445366df83af4212b17872c12"
+      "sha1": "ade20814ad855353eed6b3addf55fc7b5107d721"
     },
     {
       "path": "content/mods/better-third-person.json",
@@ -130,7 +130,7 @@
     },
     {
       "path": "content/mods/cirrus.json",
-      "sha1": "d4ba24fb6263f41e552c3caccefc26e364f2dd84"
+      "sha1": "fcdae588a0b6710ac2c04cd16ee69a69847be325"
     },
     {
       "path": "content/mods/cloth-config.json",
@@ -658,7 +658,7 @@
     },
     {
       "path": "content/mods/penchant.json",
-      "sha1": "17b14081e4ff4d591911de0cf686a19e95aa7984"
+      "sha1": "b12c1eeadc10b5b4c7ef14676a33ad3237470161"
     },
     {
       "path": "content/mods/pillager-caravans.json",
@@ -774,7 +774,7 @@
     },
     {
       "path": "content/mods/simple-voice-chat.json",
-      "sha1": "edc0b858315ac2bb288d3a11025341d7bfe52d1d"
+      "sha1": "66b515684ba578ac5c799864ea255f549d075d3a"
     },
     {
       "path": "content/mods/simulated-diagram-snapshots.json",
@@ -818,7 +818,7 @@
     },
     {
       "path": "content/mods/spawn-spires.json",
-      "sha1": "345cf88fcf2e7b22256bca161157de0dff0205e9"
+      "sha1": "9f39eb97a1c0bb1b71e5f106320278dd57e43a6d"
     },
     {
       "path": "content/mods/spyglass-improvements.json",
@@ -950,7 +950,7 @@
     },
     {
       "path": "content/mods/vista_tv.json",
-      "sha1": "73c1065ca4cb7a7fd510787117a1cca5b8505d31"
+      "sha1": "b5394a55fb6eea28053dbe7fd129cba5fe3e6140"
     },
     {
       "path": "content/mods/wakes-reforged.json",
