@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "PxQSWIcD",
       "slug": "sodium-dynamic-lights",
-      "versionId": "XI0WLXdn",
-      "versionNumber": "neoforge-1.21.1-1.0.10",
-      "filename": "sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/PxQSWIcD/versions/XI0WLXdn/sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar",
-      "sha1": "02e9bc7ba28147cdf2d608ecf4f2c1eab34b4652",
-      "sha512": "ec19a81cf2dfde255990a457d8f6d7375df53cb94190dce71c4bfe5d5263f4862027ce4aa0af20cb11d56c7c031d5e149b3bdf95bec6343e5bd4552450b14c0a",
-      "fileSize": 299353
+      "versionId": "4cI3bWuZ",
+      "versionNumber": "2.0.2+1.21.1-neoforge",
+      "filename": "sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/PxQSWIcD/versions/4cI3bWuZ/sodium_dynamic_lights-2.0.2%2B1.21.1-neoforge.jar",
+      "sha1": "39d7d89cf5ed65e9ab3db75362987b3731b148e0",
+      "sha512": "84f8b6246d91f69f7dd8c2b4a84566a4d9873e914be13cc3a45c0728c17f70c345de54f2b13a6bbd53e706dcb39e06c825c3d914a7a915aa838f1daaa0c0ce80",
+      "fileSize": 510446
     }
   },
   "dependents": [],

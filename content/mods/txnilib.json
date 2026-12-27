@@ -1,0 +1,25 @@
+{
+  "name": "TxniLib",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "vBbPDuOs",
+      "slug": "txnilib",
+      "versionId": "fqFbbxlH",
+      "versionNumber": "2.1.0+1.21.1-neoforge",
+      "filename": "txnilib-2.1.0+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/vBbPDuOs/versions/fqFbbxlH/txnilib-2.1.0%2B1.21.1-neoforge.jar",
+      "sha1": "5e1bf8d61cb1f7af8d13adda8913770066e7ae45",
+      "sha512": "7aaa18856b781e50339fd407795d1b42aa2fa78308bb3db1ad7ffd259cfa2f71564372474cf9d3f07f9697d8b37a174bc838c3054728f57a99f5518dec15c413",
+      "fileSize": 718922
+    }
+  },
+  "dependents": [
+    "PxQSWIcD"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

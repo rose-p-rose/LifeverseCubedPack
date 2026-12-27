@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "e0M1UDsY",
       "slug": "collective",
-      "versionId": "5J3uMr4R",
-      "versionNumber": "1.21.1-8.89-fabric+forge+neo",
-      "filename": "collective-1.21.1-8.89.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/e0M1UDsY/versions/5J3uMr4R/collective-1.21.1-8.89.jar",
-      "sha1": "a4eca8ecf0ae7472d8096ba9aacc68bf95e20ef9",
-      "sha512": "4bcbb826ecdd5e449be331b8465c4fe39380b809bab264a975df141bcbe11727cb8f09e5ca3e01ada1b214680baf7b9add618bafcc7d6f7b51372120d37bf21c",
-      "fileSize": 1650605
+      "versionId": "KbNtpjar",
+      "versionNumber": "1.21.1-9.8-fabric+forge+neo",
+      "filename": "collective-1.21.1-9.8.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/e0M1UDsY/versions/KbNtpjar/collective-1.21.1-9.8.jar",
+      "sha1": "0ed375bfb67957a7b1f0717fe4243100b7ec9242",
+      "sha512": "c4077f882c44e1706db0cfa886845cf31b2ba80f8dc4b02a65daab0e43363d73bd3788b678827b0aa6ad65ecda528514d21d950db630d877912ced3c55233799",
+      "fileSize": 1807740
     }
   },
   "dependents": [

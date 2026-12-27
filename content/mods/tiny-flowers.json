@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "S0Lqneqb",
       "slug": "tiny-flowers",
-      "versionId": "M7Ib8Vtu",
-      "versionNumber": "v2.1.1+1.21.1-neoforge",
-      "filename": "tiny_flowers-neoforge-1.21.1-2.1.1+1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/S0Lqneqb/versions/M7Ib8Vtu/tiny_flowers-neoforge-1.21.1-2.1.1%2B1.21.1.jar",
-      "sha1": "62c98e8306573d51645f256be902730cb32257e7",
-      "sha512": "83f332fbc457e547627acdc0dc1dfe79fb8fe4d549cc603f1f0b80836aa2935173262aae270978c33eb6fde2b8f1d4e148062015a59f970eeae193aa6ea4de7b",
-      "fileSize": 505214
+      "versionId": "86PysBLA",
+      "versionNumber": "v2.2.0+1.21.1-neoforge",
+      "filename": "tiny_flowers-neoforge-1.21.1-2.2.0+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/S0Lqneqb/versions/86PysBLA/tiny_flowers-neoforge-1.21.1-2.2.0%2B1.21.1.jar",
+      "sha1": "90f7d702536bcbf2ab468828c7d76ef63958612e",
+      "sha512": "a4bff407a3456ca4cd05ead489179b29f17b4b62c43e9aee925bfb8e18192e9ab90e471a1f164db6db48a57e2fa9cfca8c4492c8e6ce0995df1a3631e343c444",
+      "fileSize": 538639
     }
   },
   "dependents": [],

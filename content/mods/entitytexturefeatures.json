@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "BVzZfTc1",
       "slug": "entitytexturefeatures",
-      "versionId": "ds8cqZB1",
-      "versionNumber": "7.2.9-neoforge-1.21",
-      "filename": "entity_texture_features-7.2.9-1.21-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/BVzZfTc1/versions/ds8cqZB1/entity_texture_features-7.2.9-1.21-neoforge.jar",
-      "sha1": "1a9aa04a0ea6ecb5df373da5e1ae4b9577b70f67",
-      "sha512": "c279c6e724f13d6a981d20aa46f3f5cc51a110db11d18e0f96e61f22b46c51916da1fc3c9d8b8fce38131978433f11f1e0bdb7c575e14599c3034410b408c0b6",
-      "fileSize": 819867
+      "versionId": "B3V6gc0V",
+      "versionNumber": "7.2.11-neoforge-1.21",
+      "filename": "entity_texture_features-7.2.11-1.21-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/BVzZfTc1/versions/B3V6gc0V/entity_texture_features-7.2.11-1.21-neoforge.jar",
+      "sha1": "15d53d4f525d06661f62f1070c7b7d9d0b14b63c",
+      "sha512": "f9a1ca6d8116d3d201cfcb756f261ee844e57daab4306db6913b64be88c12bb0b0ed52b087caf0d47f04733351244d859627ee91f9cf1d225b41e03fe92b635c",
+      "fileSize": 837144
     }
   },
   "dependents": [

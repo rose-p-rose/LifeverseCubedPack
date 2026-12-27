@@ -8,23 +8,23 @@
     "modrinth": {
       "id": "u6dRKJwZ",
       "slug": "jei",
-      "versionId": "iv3KiVkE",
-      "versionNumber": "19.64.0.455",
-      "filename": "jei-1.21.1-neoforge-19.64.0.455.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/iv3KiVkE/jei-1.21.1-neoforge-19.64.0.455.jar",
-      "sha1": "f6d6fc08d54c40752926b570a2220471e8c45c1a",
-      "sha512": "fdd02e57ce4dcf20b69860a5ace1b97d9a771486241179cf9edfe71e30c69bb4003b046d0cce8d8c4913b9689f1d8b04cf0542b0b04a6cf0b3b0465f3bb11702",
-      "fileSize": 2375741
+      "versionId": "Eynzc0hl",
+      "versionNumber": "19.76.1.484",
+      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
+      "sha512": "ba1534370217b888f4cec4381139029745ff99339fe8b0a787c10d9aa1544d178fa621766a26b01a4ea6503a249e1a3ae20275de5787aa107dff4ac007d9a9e8",
+      "fileSize": 7104181
     },
     "curseforge": {
       "id": "238222",
       "slug": "jei",
-      "versionId": "9205121",
-      "versionNumber": "19.64.0.455 for NeoForge 1.21.1",
-      "filename": "jei-1.21.1-neoforge-19.64.0.455.jar",
-      "downloadUrl": "https://edge.forgecdn.net/files/9205/121/jei-1.21.1-neoforge-19.64.0.455.jar",
-      "sha1": "f6d6fc08d54c40752926b570a2220471e8c45c1a",
-      "fileSize": 2375741
+      "versionId": "9882346",
+      "versionNumber": "19.76.1.484 for NeoForge 1.21.1",
+      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9882/346/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
+      "fileSize": 7104181
     }
   },
   "dependents": [],

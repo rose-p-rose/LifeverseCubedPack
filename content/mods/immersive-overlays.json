@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "PKoLkD98",
       "slug": "immersive-overlays",
-      "versionId": "G9Y9CxGY",
-      "versionNumber": "1.8.7+1.21.1-neoforge",
-      "filename": "immersiveoverlays-1.8.7+1.21.1-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/PKoLkD98/versions/G9Y9CxGY/immersiveoverlays-1.8.7%2B1.21.1-neoforge.jar",
-      "sha1": "eca9c1c69c88d4801d733c61782c871926c7fda5",
-      "sha512": "f7ed263f581efc9cec00c4e810f2c19d9bc88a3dea0dd54740ac53df4320e056cfede6e886cbc4c725cd0dc03a9b56ecce1a5b5ec7ef6afb5ba622c8b8f3c6ae",
-      "fileSize": 691665
+      "versionId": "qKd1wgzm",
+      "versionNumber": "1.8.10+1.21.1-neoforge",
+      "filename": "immersiveoverlays-1.8.10+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/PKoLkD98/versions/qKd1wgzm/immersiveoverlays-1.8.10%2B1.21.1-neoforge.jar",
+      "sha1": "2fab0bfbfea9f303c9bcc7d4d326a70b4dfce58e",
+      "sha512": "07a9964352ecba81cee96c1b2a960fb8b918f5517c942b255d93af0a866ef2d3c731e69674b73ffa2a403081b79e05b36f13be0ab4bdb6dd8a1005fcf3037ced",
+      "fileSize": 606415
     }
   },
   "dependents": [

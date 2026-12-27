@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "kj7dPTJo",
       "slug": "wandering-trader-may-leave",
-      "versionId": "hTL8B8e4",
-      "versionNumber": "1.21.1-2.0-fabric+forge+neo",
-      "filename": "wanderingtradermayleave-1.21.1-2.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/kj7dPTJo/versions/hTL8B8e4/wanderingtradermayleave-1.21.1-2.0.jar",
-      "sha1": "b2fbab0abcb627d9ff4fd1e31ae7f3dc725c9d47",
-      "sha512": "8556bfc56117935e088b5e889e149b9bacc5c66cd1897b62b2ac67baec5d65b7f19cf67fb2d8fb7f53708bbd347f4664a47648268f06b2fd573791e54bc3f8e0",
-      "fileSize": 88911
+      "versionId": "NV3YPMc2",
+      "versionNumber": "1.21.1-2.1-fabric+forge+neo",
+      "filename": "wanderingtradermayleave-1.21.1-2.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/kj7dPTJo/versions/NV3YPMc2/wanderingtradermayleave-1.21.1-2.1.jar",
+      "sha1": "f813633e51aae059b4c539bebbd6193243634aa1",
+      "sha512": "42bb840071ca47e7a56f8c0c415e74d285711cd66fab0cd212f85202c6251e2da9eb0fa73a5f6b0e4ed7fb7009886c2ad9de6b00da275398c2f733ce8586da2b",
+      "fileSize": 88888
     }
   },
   "dependents": [],

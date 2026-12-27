@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "enable_retrogen": true,
+  "missing_id_map": {
+    "mobtowers:monster_flame": "minecraft:barrier"
+  }
+}

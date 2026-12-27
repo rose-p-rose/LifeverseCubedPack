@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "W2K5jx3j",
       "slug": "lets-do-furniture-another-furniture-handcrafted-create-sable",
-      "versionId": "nCfG3qog",
-      "versionNumber": "5.0",
-      "filename": "createfurnitureseats-5.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/W2K5jx3j/versions/nCfG3qog/createfurnitureseats-5.0.jar",
-      "sha1": "1d5869e87e76eac43d84a674b5de8549613aca12",
-      "sha512": "5edde6a6ed78856a299f65f67adc558559a6cf36db9911d544e1a1da1fa6d79e308f63c32e30ef55999085a17eaf7e4b9592d4945c595bbf79808e723a406609",
-      "fileSize": 86754
+      "versionId": "rI49HsJO",
+      "versionNumber": "6.0",
+      "filename": "createfurnitureseats-6.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/W2K5jx3j/versions/rI49HsJO/createfurnitureseats-6.0.jar",
+      "sha1": "15589b34e0419319f549a16214f9c493a4b8fb20",
+      "sha512": "0a4b2c2e41e91f70aaee82449de60545bfbd10b2de6f8d36e185d6b8d4c71b417bc0f52b2da0d7672ee77ae2ea73e66bf3b13ab2e5b400880b44d8a6efa32f06",
+      "fileSize": 103535
     }
   },
   "dependents": [],

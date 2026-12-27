@@ -26,7 +26,7 @@
     },
     {
       "path": "content/mods/amendments.json",
-      "sha1": "dc6df3bf4a66c46ce4781b9d514494f831ee27e6"
+      "sha1": "fb84bc50a4e08f925d9aa89e69d2e8660b5b2709"
     },
     {
       "path": "content/mods/ancient-remnants.json",
@@ -34,11 +34,7 @@
     },
     {
       "path": "content/mods/animal-weight.json",
-      "sha1": "3f4a9e2f7af61622ca7affc1f2bd68fcab8c37b6"
-    },
-    {
-      "path": "content/mods/antique-atlas-4.json",
-      "sha1": "aafd39fd60995b385e8b61abb31ce9292d0813f2"
+      "sha1": "573a14fa78c307f7a29353f821ac94fa66043bfe"
     },
     {
       "path": "content/mods/appleskin.json",
@@ -57,6 +53,10 @@
       "sha1": "900154c935a0c795d270daac78c3cc3b2e48647b"
     },
     {
+      "path": "content/mods/asphodel-api.json",
+      "sha1": "299a264e2b610f20c55f2f6187de542fd24b1d30"
+    },
+    {
       "path": "content/mods/backpacked-world-of-color.json",
       "sha1": "ae5f7f3894d7e61b4b28cfd4421ce0d90180763a"
     },
@@ -66,7 +66,7 @@
     },
     {
       "path": "content/mods/baguettelib.json",
-      "sha1": "86a6453d90c72abead37b6e4142ff2a5df7701f0"
+      "sha1": "969ef81f1d77a001dca384207bdde6b1b04c7b0b"
     },
     {
       "path": "content/mods/bears-storage-crates.json",
@@ -85,10 +85,6 @@
       "sha1": "57860d1c55a4cfa4e4672ff6f1d8c42e6a82e542"
     },
     {
-      "path": "content/mods/big-water.json",
-      "sha1": "3b8bf06b32635f0780950160e1107c8aed7215b4"
-    },
-    {
       "path": "content/mods/biolith.json",
       "sha1": "596cacb098ba8295d359ecb90420298f69a6d6fc"
     },
@@ -102,7 +98,7 @@
     },
     {
       "path": "content/mods/blueprint.json",
-      "sha1": "693dc516fa7c26fe147ebc2ec62d5653d73fcd84"
+      "sha1": "dbdb02a0df0bc2425ce39ec35f22e8b63b9f24a2"
     },
     {
       "path": "content/mods/brewin-and-chewin.json",
@@ -118,7 +114,7 @@
     },
     {
       "path": "content/mods/caverns-and-chasms.json",
-      "sha1": "82f508b9dac92201b375151d8cd27b6256a3aafc"
+      "sha1": "02ed3ab3d1ecda5ed3e76a767ff5920889cb1fee"
     },
     {
       "path": "content/mods/chat-heads.json",
@@ -134,7 +130,7 @@
     },
     {
       "path": "content/mods/cloth-config.json",
-      "sha1": "f5564763656f86322bff9fde48bb59010122f1cc"
+      "sha1": "1a6a03555eb34f887842f2e156c91e29c9c11691"
     },
     {
       "path": "content/mods/clumps.json",
@@ -142,11 +138,11 @@
     },
     {
       "path": "content/mods/clutternomore.json",
-      "sha1": "4f58f83d84a95a41a522c9a5e1f9ce11a4bb817c"
+      "sha1": "330e6c3761a6afc8a1f42139cd6ae56302f188f7"
     },
     {
       "path": "content/mods/collective.json",
-      "sha1": "a8211aab4fab647b10aaac7fd20b50a2dad8e0ef"
+      "sha1": "f89d904165c364fe7ff4a28fcb45943fc7e69ba6"
     },
     {
       "path": "content/mods/configured.json",
@@ -198,7 +194,7 @@
     },
     {
       "path": "content/mods/create-alerted.json",
-      "sha1": "56bb1491fbc42a71b939af076ab3e96259a0f375"
+      "sha1": "cd025a3eb8ab4b6ea6ba701d042d9233cebc8a26"
     },
     {
       "path": "content/mods/create-backtank-trims.json",
@@ -290,7 +286,7 @@
     },
     {
       "path": "content/mods/durability-tooltip.json",
-      "sha1": "6f9ff5b08af8c022b19221ea41d6f324183b910d"
+      "sha1": "a0c954f9ff2b8005bce121b86177beb4320b884f"
     },
     {
       "path": "content/mods/easy-anvils.json",
@@ -298,7 +294,7 @@
     },
     {
       "path": "content/mods/easy-mob-spawn-control.json",
-      "sha1": "c2f7a83842766d0a712aadfc0fdc0a4a30f9b1e3"
+      "sha1": "1129f4a44ab4e3d3eafc18d91ef8c76ba912f4ce"
     },
     {
       "path": "content/mods/easy-shulker-boxes.json",
@@ -314,7 +310,7 @@
     },
     {
       "path": "content/mods/entity-model-features.json",
-      "sha1": "4463fb7b55697cf4aa182c465fc9856c3a4b3865"
+      "sha1": "721a702d343b1c05f4b656a4a4d426ab33268a96"
     },
     {
       "path": "content/mods/entityculling.json",
@@ -322,7 +318,7 @@
     },
     {
       "path": "content/mods/entitytexturefeatures.json",
-      "sha1": "58da9f917fba5d35ab6c000444517680443a91a5"
+      "sha1": "c666723a4998feada96de861fe3cd0b3062a7283"
     },
     {
       "path": "content/mods/estrogen.json",
@@ -342,7 +338,7 @@
     },
     {
       "path": "content/mods/every-compat.json",
-      "sha1": "a8859080a8788a27f7a7917e27e8c17b21b2fbf7"
+      "sha1": "5a814721d98f93b8a51de9bc93799293afd0c7f9"
     },
     {
       "path": "content/mods/explosive-enhancement-forge.json",
@@ -365,10 +361,6 @@
       "sha1": "7dc1b9b6995ea10d8b9118c4afbe34e7e8df2515"
     },
     {
-      "path": "content/mods/extreme_sound_muffler.json",
-      "sha1": "3c41e533f9107303f4795c45ef2a54feca13f2b0"
-    },
-    {
       "path": "content/mods/farmers-delight.json",
       "sha1": "1c9f43323548b6fc0de584ae73cc26be9838f147"
     },
@@ -378,7 +370,7 @@
     },
     {
       "path": "content/mods/field-guide.json",
-      "sha1": "6ceac05abd913f2ddb49ba90e0e3311447a6c308"
+      "sha1": "412b95460b4f5f0c8b9372de9360d6157ae1ec13"
     },
     {
       "path": "content/mods/figura.json",
@@ -402,7 +394,7 @@
     },
     {
       "path": "content/mods/fusion-connected-textures.json",
-      "sha1": "ddc42d6e68d63a6401aab7fb14a98ff1ba4bfe0c"
+      "sha1": "c81979f1aa0dfa2be92564d2bc3d5d78b005de8f"
     },
     {
       "path": "content/mods/fzzy-config.json",
@@ -410,7 +402,7 @@
     },
     {
       "path": "content/mods/gallery.json",
-      "sha1": "9da9e691f1ab13234ce9882c7e533571c940464d"
+      "sha1": "4c0d0340dc098b6226045063ab6c32fe2eaf7983"
     },
     {
       "path": "content/mods/geckolib.json",
@@ -462,11 +454,11 @@
     },
     {
       "path": "content/mods/immersive-overlays.json",
-      "sha1": "20c0b0b2847a72a4214705ae6107b0b6243ffbf4"
+      "sha1": "9989e6a857734416e34c03f0996839e80eb15b64"
     },
     {
       "path": "content/mods/immersive-paintings.json",
-      "sha1": "aa493003792606cdeec0ddabde61edfa28deee64"
+      "sha1": "cfbca79efc1146b430436f4d61cea6a410731ac8"
     },
     {
       "path": "content/mods/irons-artifice.json",
@@ -474,7 +466,7 @@
     },
     {
       "path": "content/mods/irons-lib.json",
-      "sha1": "c409997e5da4c3626e6d41a54ddde0fb0d6d0993"
+      "sha1": "354975c555da90b6e36f60fc04d42eb8a67fe495"
     },
     {
       "path": "content/mods/irons-simple-blood.json",
@@ -490,7 +482,7 @@
     },
     {
       "path": "content/mods/jei.json",
-      "sha1": "1f191a1b8dcb975b1c7bb17e82dd93e1755f3442"
+      "sha1": "fbb680aa61c1b517a234763fa0bc6337eccf406f"
     },
     {
       "path": "content/mods/jeioptimizer.json",
@@ -518,11 +510,11 @@
     },
     {
       "path": "content/mods/lets-do-furniture-another-furniture-handcrafted-create-sable.json",
-      "sha1": "bda35c4a65ad171cf355e6ae5f0dfccf57c0fc44"
+      "sha1": "bea8df94f79f856b23faa0b6fdeac8429fcaffe7"
     },
     {
       "path": "content/mods/lever-drugster.json",
-      "sha1": "17f2f9ce6f5a4194a551cd647c4f4ec7ecebd518"
+      "sha1": "d7f80f9c4878f194a63254f40d3a11bb1a1fac51"
     },
     {
       "path": "content/mods/lithium.json",
@@ -530,7 +522,7 @@
     },
     {
       "path": "content/mods/living-wind.json",
-      "sha1": "229bb296bc607e97a326c5e7b61663737620cfbe"
+      "sha1": "4f840ddaf4c764d37303604631dc758ea0b57325"
     },
     {
       "path": "content/mods/lodestonelib.json",
@@ -538,7 +530,7 @@
     },
     {
       "path": "content/mods/loot-journal.json",
-      "sha1": "c89a8495a41938a2ca3b7eeac2effb6167c10362"
+      "sha1": "bf75b694d01d2a4b91b9ea78ed20533b35563163"
     },
     {
       "path": "content/mods/mannequins.json",
@@ -546,19 +538,19 @@
     },
     {
       "path": "content/mods/mcqoy.json",
-      "sha1": "1cb0746375239945b73d36f52aef4fa8f037c468"
+      "sha1": "a6a1792570a6955edea9a35a14cd3e878c6d2753"
     },
     {
       "path": "content/mods/mezzconfig.json",
-      "sha1": "e66ffe986c928512ebc1537d1ecae6f41b0f3652"
+      "sha1": "d2e688333d196659cb02fb996941660884120559"
     },
     {
       "path": "content/mods/midnightlib.json",
-      "sha1": "29150ac3ef3f6033746939f2f5511b6439acf488"
+      "sha1": "4baa6030d862fd825de7856e24c32b81670739d8"
     },
     {
       "path": "content/mods/mini-music-tweaks.json",
-      "sha1": "61eb33fbe12fadfdc507d85d750475b0f2a1c2a7"
+      "sha1": "26f314a7c9580ea5128cd795863c3c17e7e3aee0"
     },
     {
       "path": "content/mods/minopp.json",
@@ -574,7 +566,7 @@
     },
     {
       "path": "content/mods/moonlight.json",
-      "sha1": "e9d366bfdd37ec68da7468a9180aa006f3fe5e6b"
+      "sha1": "8248c69f389c0346b5e9365b5c0539163c432f1a"
     },
     {
       "path": "content/mods/mru.json",
@@ -598,7 +590,7 @@
     },
     {
       "path": "content/mods/no-mans-land.json",
-      "sha1": "15cf6e5bd4234a044189c84b3c109e0578444001"
+      "sha1": "00692f8d74ff099d486e740da95120edeb317e81"
     },
     {
       "path": "content/mods/no-precision-mechanism-junk.json",
@@ -630,7 +622,7 @@
     },
     {
       "path": "content/mods/offgrid.json",
-      "sha1": "d15c8144e43fa11e6bae20665dd9b809aa0f168b"
+      "sha1": "c5eb46970fcec99f219793797948cdb45e645ceb"
     },
     {
       "path": "content/mods/one-click-join.json",
@@ -654,7 +646,7 @@
     },
     {
       "path": "content/mods/particular-reforged.json",
-      "sha1": "fceb89498c822254f4a1eaf13824c207b10b8552"
+      "sha1": "6d30eb905fdf9142e550034c34115797dcce4474"
     },
     {
       "path": "content/mods/penchant.json",
@@ -674,7 +666,7 @@
     },
     {
       "path": "content/mods/polytone.json",
-      "sha1": "78b9ead6b321bdc52fdf4b68a5c85eed39b4ef1c"
+      "sha1": "e4ac897aeb46cbda7159282e36bfd760deb87d9b"
     },
     {
       "path": "content/mods/post-it.json",
@@ -686,11 +678,11 @@
     },
     {
       "path": "content/mods/reconnectible-chains.json",
-      "sha1": "88c80bd78625870b87433d8cb2a2dd369744e7df"
+      "sha1": "67df2ed22301701d0fca19e15ca74c09ae1d1a96"
     },
     {
       "path": "content/mods/reeses-sodium-options.json",
-      "sha1": "3c991c53ab7d0391e5c5faae2c59c4c6c23ef155"
+      "sha1": "a5164b35ba67c36b2ffcfc0c3213c13ce15304cc"
     },
     {
       "path": "content/mods/refurbished-furniture.json",
@@ -702,15 +694,15 @@
     },
     {
       "path": "content/mods/reliable-emi.json",
-      "sha1": "1a23a659b2abe8911004aa46c08011c893849c3a"
+      "sha1": "4b461579f26e99dadce6eb0c939f63b6f31784e2"
     },
     {
       "path": "content/mods/reliable-recipes.json",
-      "sha1": "3e6993cdedf4a2ab543fcc3f6d3c510b05362c5e"
+      "sha1": "a78f15d2199628ffe2736cf62fd59c3e67e2bc88"
     },
     {
       "path": "content/mods/reliable-remover.json",
-      "sha1": "c7309b833b9b180357fe1347d5fb41cbaa6fc59a"
+      "sha1": "aa2610562bbc51b7aadc0f1db017de2da580f0bc"
     },
     {
       "path": "content/mods/resourceful-config.json",
@@ -742,7 +734,7 @@
     },
     {
       "path": "content/mods/sable.json",
-      "sha1": "ce6d5458af9674967687692b571cb06c486ade12"
+      "sha1": "2b597fda8841cd0a85e62a19a88b7377c9386f5b"
     },
     {
       "path": "content/mods/scholar.json",
@@ -782,19 +774,19 @@
     },
     {
       "path": "content/mods/sneaky-link.json",
-      "sha1": "8b60ac672d340f036741d6364159b65276ba7253"
+      "sha1": "a9d6f9cf2c8545100dfe3ff43a0da2ea8979d0ad"
     },
     {
       "path": "content/mods/snowy-spirit.json",
-      "sha1": "2e336230197f041f20846d3a964cb5c4b3876555"
+      "sha1": "46ddbfa6c7a0dc3d4931878797cb8059802aa60c"
     },
     {
       "path": "content/mods/sodium-dynamic-lights.json",
-      "sha1": "9a47537196cca81c0d7fc9f0d551b4b255128075"
+      "sha1": "3cb8f0c882ce43a32db5f350620b295f0a785723"
     },
     {
       "path": "content/mods/sodium.json",
-      "sha1": "76b977f26321e15bd7151dda1b962095b7261a37"
+      "sha1": "24f6ea1b75207d4de4956ce3a731b47644d8c019"
     },
     {
       "path": "content/mods/some-assembly-required.json",
@@ -842,7 +834,7 @@
     },
     {
       "path": "content/mods/stickers.json",
-      "sha1": "a09b5fd0896976bf305ce8e3d540983af9ac88e9"
+      "sha1": "e3754b0721c3b94acf0cf711d21e1d0b5e538eef"
     },
     {
       "path": "content/mods/stohuns-vanity-collection.json",
@@ -858,7 +850,7 @@
     },
     {
       "path": "content/mods/structure-layout-optimizer.json",
-      "sha1": "15dbcea3e7834841c3c65d0c63b87050ba9aeeee"
+      "sha1": "c21f8e812d8b23e87b8813093b04b11fcbdca924"
     },
     {
       "path": "content/mods/stylish-effects.json",
@@ -870,11 +862,7 @@
     },
     {
       "path": "content/mods/supplementaries.json",
-      "sha1": "f8da60ead947f9e330e8ed9ff32e121f6c7b7c42"
-    },
-    {
-      "path": "content/mods/surveyor.json",
-      "sha1": "ca8c83ffb392d9ae7a319f409aeba0a22709bab6"
+      "sha1": "3125415ea2a58f61fda8f3fbffaac87c2ac7ffa7"
     },
     {
       "path": "content/mods/sweety-archaeology.json",
@@ -886,7 +874,7 @@
     },
     {
       "path": "content/mods/tiny-flowers.json",
-      "sha1": "c89a2677b5d8bdd6b85e6e58c94e1071c64f9f74"
+      "sha1": "fec1bf0cb381223f94bc75a17d477aaf47814372"
     },
     {
       "path": "content/mods/tolerable-creepers.json",
@@ -895,6 +883,10 @@
     {
       "path": "content/mods/touys.json",
       "sha1": "10d5acc8421a5dcbc1d474f5c8282ec8302c5945"
+    },
+    {
+      "path": "content/mods/txnilib.json",
+      "sha1": "0522dacb72eb9c4031a185ce455082827b33c6ef"
     },
     {
       "path": "content/mods/unlocked-void-sea.json",
@@ -938,11 +930,11 @@
     },
     {
       "path": "content/mods/veil-bonk.json",
-      "sha1": "53a69b702ecc95583aeb5c8814498c6c91c9e0e5"
+      "sha1": "0e1725700382cef56f96a208429bde13ac7a23be"
     },
     {
       "path": "content/mods/veil.json",
-      "sha1": "fb0b90a33eb05c061dcdf8397a5d51f16bd51054"
+      "sha1": "7f9b684539334220ba4ab24366aebb3ef70136c5"
     },
     {
       "path": "content/mods/via-romana.json",
@@ -950,15 +942,15 @@
     },
     {
       "path": "content/mods/vista_tv.json",
-      "sha1": "b5394a55fb6eea28053dbe7fd129cba5fe3e6140"
+      "sha1": "3057290d9d6653d7cfa5a981b384120e6309de32"
     },
     {
       "path": "content/mods/wakes-reforged.json",
-      "sha1": "b41bccee9caa9930622aab5f9ab2edf51023e4cf"
+      "sha1": "a31043eaa3fc7337e7c516104b58a5253ad6bf86"
     },
     {
       "path": "content/mods/wandering-trader-may-leave.json",
-      "sha1": "b9ace3be7e0697149f997bea6b3c35ccc7a3a1b6"
+      "sha1": "07b717837e011d0574ef464118ebeff71f2aa949"
     },
     {
       "path": "content/mods/wet-backapacks.json",
@@ -970,11 +962,11 @@
     },
     {
       "path": "content/mods/woodworks.json",
-      "sha1": "78bdadf79aed12b3f95688bde42677626e56d1d2"
+      "sha1": "644c4b4aaf024d0910d57ed31a3fe017a8a30a9c"
     },
     {
       "path": "content/mods/yacl.json",
-      "sha1": "f4cc52fbee0ef8333e68d850076acb6efc60ccbc"
+      "sha1": "cba0dd1b5588838380905d36df3c4bbb37df9db1"
     },
     {
       "path": "content/mods/ziplines-rezipped.json",
@@ -2251,6 +2243,18 @@
     {
       "path": "overrides/config/reliable_remover/removal_example.json.disabled",
       "sha1": "c24a0c8204ebf3f29a475b8157416b0fb233f1ba"
+    },
+    {
+      "path": "overrides/config/reliable_replacer.json",
+      "sha1": "26469f30b2d2ca82fd0b864717ef06454da05f84"
+    },
+    {
+      "path": "overrides/config/reliable_replacer/example_rules.json.disabled",
+      "sha1": "1f9bf65ba5406180239d9a82a9b6b5c6e95e46ba"
+    },
+    {
+      "path": "overrides/config/reliable_replacer/swapper.json",
+      "sha1": "90f90af2c9542d2b6bcfd0b0c9e8a90237a82e48"
     },
     {
       "path": "overrides/config/remi/packed_packs.folderpack.json",

@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "9nfaJPtX",
       "slug": "irons-lib",
-      "versionId": "26w23ufT",
-      "versionNumber": "1.21.1-2.4.0",
-      "filename": "irons_lib-1.21.1-2.4.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/9nfaJPtX/versions/26w23ufT/irons_lib-1.21.1-2.4.0.jar",
-      "sha1": "de1eda4fd210ac622ef8df8e3245366ca0da5491",
-      "sha512": "48d6996d935be45c6da1013a493559fcc781d994662e4d51b8bf2086ae77e80f92831b885c5f413fd2640bad15b32abd935af327daabc9e8497dae1ec12027ed",
-      "fileSize": 490515
+      "versionId": "UhUo5Pkj",
+      "versionNumber": "1.21.1-2.5.0",
+      "filename": "irons_lib-1.21.1-2.5.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/9nfaJPtX/versions/UhUo5Pkj/irons_lib-1.21.1-2.5.0.jar",
+      "sha1": "bff0d76b0b48ad39f55ffadd560e49f59fef644d",
+      "sha512": "38a3ca43d4056e5d80be54893049bef6d3418af4b6027e94833e2a3cecbae841dcfe77597e99047b9dd334c9b6c5a3898b561466e4e598fb59a83dc7d34ba3ee",
+      "fileSize": 515870
     }
   },
   "dependents": [],

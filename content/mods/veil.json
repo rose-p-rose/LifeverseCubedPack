@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "3KUWeVhG",
       "slug": "veil",
-      "versionId": "IpGnlNgK",
-      "versionNumber": "4.5.2",
-      "filename": "veil-neoforge-1.21.1-4.5.2.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/3KUWeVhG/versions/IpGnlNgK/veil-neoforge-1.21.1-4.5.2.jar",
-      "sha1": "b9994fd16bac1f78633e17b69ea04b76c0f2654f",
-      "sha512": "046de1b45b94431c4faba4dd16b559491a433644a1ea1aa7e1edf2a5c37bde85d192bbf362297d4a4a04b8ab24ba9b6f9ec72a84f8de3affdb87bc72d52aa8c1",
-      "fileSize": 3402614
+      "versionId": "3EpovVRv",
+      "versionNumber": "4.6.1",
+      "filename": "veil-neoforge-1.21.1-4.6.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/3KUWeVhG/versions/3EpovVRv/veil-neoforge-1.21.1-4.6.1.jar",
+      "sha1": "6c09e5141a9b2a3a089b94eef6770dd35852c717",
+      "sha512": "73643c2dca339cad1fd7c5ba37363706dbd3db55bbb0b1eb2f0403a466398905c64ddee03d00f1c6916fe5890e267982f5240f171dccac87ab31b4027eea168b",
+      "fileSize": 3414729
     }
   },
   "dependents": [

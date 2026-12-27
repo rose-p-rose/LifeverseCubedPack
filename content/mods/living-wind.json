@@ -8,12 +8,12 @@
     "curseforge": {
       "id": "1743716",
       "slug": "living-wind",
-      "versionId": "9734233",
-      "versionNumber": "v1.4.1 - [NeoForge 1.21.1]",
-      "filename": "LivingWind-NeoForge-1.21.1-v1.4.1.jar",
-      "downloadUrl": "https://edge.forgecdn.net/files/9734/233/LivingWind-NeoForge-1.21.1-v1.4.1.jar",
-      "sha1": "47b0d17a2c15c68b891559702f5622c0d92de745",
-      "fileSize": 20382463
+      "versionId": "10325261",
+      "versionNumber": "v1.5.1 - [NeoForge 1.21.1]",
+      "filename": "LivingWind-NeoForge-1.21.1-v1.5.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/10325/261/LivingWind-NeoForge-1.21.1-v1.5.1.jar",
+      "sha1": "d4411eb1743e20a9e359fd47b16600c26ddc7e3b",
+      "fileSize": 20913676
     }
   },
   "dependents": [],

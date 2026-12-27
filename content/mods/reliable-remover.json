@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "pLxsKvNt",
       "slug": "reliable-remover",
-      "versionId": "XajLKHUz",
-      "versionNumber": "3.10.0+1.21.1-neoforge",
-      "filename": "reliable_remover-3.10.0+1.21.1-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/pLxsKvNt/versions/XajLKHUz/reliable_remover-3.10.0%2B1.21.1-neoforge.jar",
-      "sha1": "921e257e9f7f1913da9e33d23a332dc619235e94",
-      "sha512": "555f6dca1ca2630cbc9aa181addc372052fdf998f5c8d7222caba86b95c1696b9f827e932ad541e0e5e110adb7efb7f8367343989aeddb5b4d0f037795f25f2d",
-      "fileSize": 203883
+      "versionId": "yZjD469w",
+      "versionNumber": "3.10.1+1.21.1-neoforge",
+      "filename": "reliable_remover-3.10.1+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/pLxsKvNt/versions/yZjD469w/reliable_remover-3.10.1%2B1.21.1-neoforge.jar",
+      "sha1": "0b0ea4e318f156a4009d9460e7fdfbf34e3222d5",
+      "sha512": "26cd6f776766e00a3d1b8140e8cacd7187bd9c5ef2fea990338ad376af9a8e84fac7fc159c612c2acf5a263dd86746c2fb7d2b6c596d8be9d35e3726da273b90",
+      "fileSize": 204118
     }
   },
   "dependents": [],

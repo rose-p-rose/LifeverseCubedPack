@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "55vbzcdN",
       "slug": "create-alerted",
-      "versionId": "EqLJKVBE",
-      "versionNumber": "0.2.2",
-      "filename": "CreateAlerted-0.2.2.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/55vbzcdN/versions/EqLJKVBE/CreateAlerted-0.2.2.jar",
-      "sha1": "648bb3a37530d1fe93f3b11973d3ac1bf6135276",
-      "sha512": "57c2c244084de1c6f4f43026f1b7f9e7e7af477c11b0b7611fea974d9fea2941c6724346f3e77058a7b592df945e48f1432e0c8dbc5f2a88fb1765dfb8128c19",
-      "fileSize": 320034
+      "versionId": "B8mbufkl",
+      "versionNumber": "0.2.3",
+      "filename": "CreateAlerted-0.2.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/55vbzcdN/versions/B8mbufkl/CreateAlerted-0.2.3.jar",
+      "sha1": "278d972160803b2ec654c72c14d7a7e54b8e2ef7",
+      "sha512": "b60c8d05cd75041d4cc23c5b9db8c00a9675ac915a89702441cbb3183937e726673d6e278bc0889282917138284edf7bcbc9505808fd2f7523938bef22e766c2",
+      "fileSize": 335593
     }
   },
   "dependents": [],

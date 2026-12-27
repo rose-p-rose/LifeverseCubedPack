@@ -8,12 +8,12 @@
     "curseforge": {
       "id": "1544774",
       "slug": "animal-weight",
-      "versionId": "8974822",
-      "versionNumber": "animalweights-1.21.1-NeoForge-1.2.1.jar",
-      "filename": "animalweights-1.21.1-NeoForge-1.2.1.jar",
-      "downloadUrl": "https://edge.forgecdn.net/files/8974/822/animalweights-1.21.1-NeoForge-1.2.1.jar",
-      "sha1": "1baa1ff796e21ba5177f5968a926d71c391be963",
-      "fileSize": 114387
+      "versionId": "10510580",
+      "versionNumber": "animalweights-1.21.1-NeoForge-1.2.5.jar",
+      "filename": "animalweights-1.21.1-NeoForge-1.2.5.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/10510/580/animalweights-1.21.1-NeoForge-1.2.5.jar",
+      "sha1": "574363484fcc8ccd1c72c3aa4f418ff4cd90dfcc",
+      "fileSize": 123480
     }
   },
   "dependents": [],

@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "eiONV3dI",
       "slug": "mini-music-tweaks",
-      "versionId": "nkSMErSJ",
-      "versionNumber": "2.1.1+1.21.1-neoforge",
-      "filename": "music_tweaks-2.1.1+1.21.1-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/eiONV3dI/versions/nkSMErSJ/music_tweaks-2.1.1%2B1.21.1-neoforge.jar",
-      "sha1": "de1bb926437b9bd615be063880c19987658c0550",
-      "sha512": "080d9d2557e3dfb84d4291897dfacb49db80a26b801735494c3a1e509d152262d8b8d29a822a0376acc87a084598058c5b4664a35b49eef96094f8e683f6078c",
-      "fileSize": 93731
+      "versionId": "YNQGmhKA",
+      "versionNumber": "2.2.0+1.21.1-neoforge",
+      "filename": "music_tweaks-2.2.0+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/eiONV3dI/versions/YNQGmhKA/music_tweaks-2.2.0%2B1.21.1-neoforge.jar",
+      "sha1": "31ebed84dc0f96b445d78cdaa365cc6d18d10b8c",
+      "sha512": "3d92b691cba91cf3165b4f3c30b61a5c2904e4dc7be51a652b003991892b4727cd804e8f21d8946e9fd762d356d6b9d1cc99f7761c0ce52e6c04ff732b8c91fc",
+      "fileSize": 94069
     }
   },
   "dependents": [],

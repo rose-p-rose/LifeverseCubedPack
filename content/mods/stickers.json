@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "HodH2ApS",
       "slug": "stickers",
-      "versionId": "zjPkk2nA",
-      "versionNumber": "2.1.0",
-      "filename": "stickers-2.1.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/HodH2ApS/versions/zjPkk2nA/stickers-2.1.0.jar",
-      "sha1": "0e64ff93cb9a16d0f302dffc7116073d012b8d96",
-      "sha512": "28ad10e7d3f782d69e9394a3744fa5a705ff3c64d7d7030e7133e820458c582e76662367b29068dea5181a36bc85263edbd8c5f9fb8ee0eae8c0942ef86b6818",
-      "fileSize": 116097
+      "versionId": "MS8jzQhb",
+      "versionNumber": "2.1.1",
+      "filename": "stickers-2.1.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/HodH2ApS/versions/MS8jzQhb/stickers-2.1.1.jar",
+      "sha1": "feb9e87eb0135f70535f8c667133d3a58dfe707f",
+      "sha512": "2370e21ecfd292565bfb0bf6e952a6d482a521f59f9091731ff8d6ab3dc8de24e2187912bcc636cd23f007d5bcb1d8c696b5d9ce1a8f3e62493cdca071d13c0b",
+      "fileSize": 106408
     }
   },
   "dependents": [],
