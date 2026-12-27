@@ -2413,6 +2413,10 @@
       "sha1": "951bfbf6e95fdaabd6b70d59b7fe218a55c807b1"
     },
     {
+      "path": "overrides/config/snowyspirit-common.toml",
+      "sha1": "1d29b49810b44c82565200b340f1a8be343b6471"
+    },
+    {
       "path": "overrides/config/sodium-mixins.properties",
       "sha1": "5455463ee999b945c1cff8ae90f2b705e19fb86c"
     },
